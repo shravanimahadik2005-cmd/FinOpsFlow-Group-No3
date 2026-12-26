@@ -1,0 +1,1201 @@
+Date,Cloud_Provider,Service,Department,Region,Usage_Hours,Customer_Count,Transactions,Cost,Budget
+13-04-2026,Azure,Database,IT,US-East,956,80,904,172.08,148.03
+28-09-2026,GCP,Storage,Sales,US-East,367,60,503,14.68,15.65
+17-04-2026,AWS,Storage,IT,India,627,84,1226,25.08,25.79
+13-03-2026,Azure,Compute,IT,US-East,516,45,635,61.92,64.46
+08-07-2026,GCP,Storage,HR,India,568,36,1491,22.72,22.17
+21-01-2026,AWS,Database,IT,Asia-Pacific,190,19,1335,34.2,30.05
+13-04-2026,Azure,Storage,Marketing,India,585,66,676,23.4,21.47
+02-05-2026,AWS,Data Transfer,Marketing,Asia-Pacific,255,31,1332,7.65,9.05
+03-08-2026,Azure,Compute,Sales,Asia-Pacific,253,32,862,30.36,30.15
+27-11-2026,AWS,Database,Marketing,India,515,85,216,92.7,93.94
+29-03-2026,AWS,Compute,HR,US-West,431,68,727,51.72,44.92
+10-04-2026,GCP,Database,Sales,Europe,329,63,848,59.22,51.12
+01-06-2026,AWS,Data Transfer,Marketing,US-East,96,62,1601,2.88,3.17
+11-05-2026,Azure,Compute,HR,Europe,226,6,204,27.12,28.16
+30-05-2026,Azure,Serverless,Marketing,US-East,499,40,594,39.92,41.04
+05-11-2026,GCP,Database,Marketing,US-East,528,75,1894,95.04,88.87
+15-09-2026,Azure,Serverless,IT,Asia-Pacific,287,17,145,22.96,25.5
+21-10-2026,Azure,Compute,Marketing,US-East,858,19,922,102.96,93.58
+11-07-2026,Azure,Serverless,Marketing,US-East,731,93,1454,58.48,53.6
+04-10-2026,AWS,Serverless,HR,India,178,91,1339,14.24,14.4
+10-06-2026,AWS,Compute,HR,Europe,339,64,1081,40.68,38.65
+10-11-2026,Azure,Data Transfer,IT,India,659,26,1059,19.77,18.52
+22-01-2026,GCP,Serverless,Marketing,US-East,450,67,1615,36,38.73
+10-09-2026,AWS,Serverless,IT,Asia-Pacific,400,94,1936,32,34.49
+24-08-2026,GCP,Data Transfer,Marketing,India,505,79,944,15.15,17.25
+18-02-2026,Azure,Serverless,Sales,India,390,78,548,31.2,31.08
+28-02-2026,Azure,Serverless,Sales,US-West,315,29,635,25.2,22.06
+19-06-2026,AWS,Serverless,IT,US-East,751,52,610,60.08,56.82
+07-07-2026,Azure,Storage,IT,Asia-Pacific,996,47,1581,39.84,47.53
+28-09-2026,AWS,Data Transfer,IT,India,829,42,1670,24.87,26.33
+09-07-2026,Azure,Serverless,HR,India,682,45,1659,54.56,59.93
+24-06-2026,Azure,Data Transfer,HR,Asia-Pacific,522,49,639,15.66,13.35
+20-02-2026,AWS,Database,HR,US-East,757,92,1607,136.26,140.53
+24-02-2026,AWS,Database,IT,US-West,958,44,115,172.44,148.84
+01-09-2026,AWS,Serverless,Marketing,India,197,21,1694,15.76,16.54
+16-11-2026,Azure,Data Transfer,Sales,US-West,939,92,342,28.17,33.02
+11-05-2026,Azure,Data Transfer,IT,Europe,525,61,1330,15.75,18.73
+03-11-2026,GCP,Data Transfer,HR,US-East,922,6,1011,27.66,28.74
+15-05-2026,AWS,Storage,HR,Europe,653,66,1394,26.12,26.39
+21-01-2026,Azure,Database,IT,Europe,436,92,860,78.48,92.67
+25-11-2026,Azure,Data Transfer,IT,Europe,511,13,1902,15.33,16.64
+16-06-2026,AWS,Data Transfer,HR,US-East,739,72,804,22.17,19.35
+01-10-2026,GCP,Storage,Marketing,US-East,269,85,1970,10.76,10.9
+30-03-2026,AWS,Storage,HR,Asia-Pacific,522,21,1853,20.88,19.5
+12-11-2026,GCP,Data Transfer,HR,US-West,80,54,214,2.4,2.43
+14-01-2026,Azure,Compute,IT,US-West,487,98,1703,58.44,58.99
+30-08-2026,GCP,Data Transfer,Marketing,Asia-Pacific,187,44,1422,5.61,5.91
+22-09-2026,Azure,Data Transfer,HR,Asia-Pacific,466,62,1960,13.98,13.63
+22-02-2026,AWS,Storage,HR,Europe,198,79,1606,7.92,7.19
+02-04-2026,AWS,Storage,Sales,Asia-Pacific,300,89,496,12,12.32
+21-09-2026,AWS,Data Transfer,IT,India,529,25,493,15.87,18.1
+04-02-2026,GCP,Data Transfer,Sales,US-West,774,22,1198,23.22,25.13
+25-07-2026,Azure,Data Transfer,Sales,Asia-Pacific,929,59,1077,27.87,26.99
+22-03-2026,AWS,Storage,HR,India,988,33,1605,39.52,46.53
+19-02-2026,AWS,Data Transfer,IT,India,301,28,1226,9.03,10.56
+02-01-2026,Azure,Data Transfer,Marketing,India,955,78,396,28.65,26.45
+23-02-2026,AWS,Serverless,HR,India,765,21,1101,61.2,52.86
+16-04-2026,Azure,Compute,Marketing,Europe,644,22,277,77.28,85.74
+17-09-2026,Azure,Database,Marketing,India,820,46,1338,147.6,168.21
+06-11-2026,Azure,Compute,IT,Europe,292,88,1066,35.04,41.65
+10-07-2026,Azure,Serverless,Sales,Europe,553,49,414,44.24,51.38
+06-08-2026,Azure,Database,IT,India,855,86,1162,153.9,163.16
+13-02-2026,GCP,Data Transfer,Marketing,US-West,386,21,358,11.58,11.99
+11-06-2026,AWS,Serverless,HR,India,667,77,1839,53.36,45.88
+21-07-2026,GCP,Data Transfer,Marketing,India,165,18,106,4.95,4.63
+27-09-2026,AWS,Storage,HR,India,517,53,148,20.68,20.9
+31-10-2026,GCP,Serverless,HR,US-West,422,33,1661,33.76,36.12
+28-09-2026,Azure,Storage,IT,US-East,537,99,260,21.48,22.45
+03-08-2026,AWS,Serverless,Marketing,US-East,364,8,1992,29.12,32.32
+09-09-2026,AWS,Serverless,Sales,Europe,568,86,275,45.44,43.07
+09-07-2026,GCP,Storage,Marketing,Europe,772,24,1714,30.88,32.35
+23-10-2026,GCP,Database,Marketing,US-West,196,51,1125,35.28,31.08
+01-08-2026,AWS,Compute,Sales,Asia-Pacific,40,13,1100,4.8,4.77
+27-07-2026,GCP,Data Transfer,IT,US-East,269,81,554,8.07,8.98
+25-08-2026,GCP,Serverless,Marketing,Europe,430,83,1767,34.4,37.59
+22-02-2026,GCP,Data Transfer,Marketing,US-East,538,31,375,16.14,19.32
+07-10-2026,Azure,Storage,HR,US-West,560,19,597,22.4,21.22
+05-08-2026,Azure,Data Transfer,Marketing,US-West,313,96,1752,9.39,9.62
+09-09-2026,GCP,Storage,Sales,Asia-Pacific,951,23,775,38.04,36.72
+07-07-2026,GCP,Data Transfer,HR,Asia-Pacific,995,94,1923,29.85,29.98
+10-02-2026,Azure,Compute,IT,US-West,953,56,1151,114.36,131.51
+06-06-2026,Azure,Compute,HR,Europe,48,30,1456,5.76,6.28
+15-01-2026,AWS,Compute,Sales,US-East,498,93,1124,59.76,69.25
+28-10-2026,AWS,Compute,Sales,India,653,30,1311,78.36,72.19
+06-03-2026,Azure,Compute,HR,Asia-Pacific,551,30,155,66.12,76.41
+23-11-2026,GCP,Compute,IT,India,679,50,646,81.48,70.96
+09-01-2026,GCP,Storage,HR,Europe,287,96,1235,11.48,13.33
+09-05-2026,GCP,Serverless,IT,Asia-Pacific,212,53,1921,16.96,16.37
+16-05-2026,GCP,Data Transfer,HR,India,75,86,1433,2.25,2.16
+04-03-2026,AWS,Compute,Sales,Europe,117,57,135,14.04,14.45
+19-05-2026,Azure,Storage,Marketing,US-East,277,7,538,11.08,13.07
+22-03-2026,GCP,Storage,Marketing,Europe,231,70,1852,9.24,8.01
+12-06-2026,AWS,Storage,IT,Asia-Pacific,813,46,1715,32.52,31.65
+16-10-2026,GCP,Serverless,IT,US-West,539,23,1949,43.12,49.58
+18-09-2026,Azure,Data Transfer,IT,US-East,99,21,694,2.97,2.94
+19-08-2026,AWS,Serverless,Sales,India,702,37,1700,56.16,51.65
+10-02-2026,Azure,Database,HR,Asia-Pacific,264,80,1448,47.52,47.46
+28-01-2026,Azure,Storage,Sales,US-West,464,53,1763,18.56,18.28
+15-05-2026,AWS,Database,Marketing,Europe,262,60,406,47.16,55.2
+20-07-2026,AWS,Compute,IT,US-West,266,67,1657,31.92,35.64
+24-11-2026,AWS,Compute,HR,Asia-Pacific,392,7,1851,47.04,48.3
+25-09-2026,AWS,Serverless,Marketing,Asia-Pacific,451,53,718,36.08,43.15
+02-02-2026,AWS,Data Transfer,Marketing,US-West,867,59,1232,26.01,26.34
+17-02-2026,AWS,Database,Marketing,Europe,608,30,1495,109.44,95.25
+03-03-2026,AWS,Data Transfer,Sales,US-West,99,76,456,2.97,2.8
+04-08-2026,GCP,Serverless,IT,Asia-Pacific,758,56,280,60.64,60.8
+20-10-2026,Azure,Compute,Marketing,Asia-Pacific,399,11,1479,47.88,43.33
+09-04-2026,AWS,Data Transfer,IT,India,591,50,1799,17.73,20.95
+21-06-2026,GCP,Data Transfer,Sales,India,53,50,167,1.59,1.78
+02-08-2026,GCP,Compute,Marketing,US-East,721,20,391,86.52,81.67
+04-02-2026,GCP,Database,Sales,Asia-Pacific,673,28,791,121.14,128.02
+15-08-2026,Azure,Compute,Sales,India,607,65,280,72.84,80.31
+11-04-2026,AWS,Data Transfer,IT,US-West,28,58,1589,0.84,0.99
+11-05-2026,GCP,Database,Marketing,Europe,110,66,533,19.8,22.94
+14-09-2026,Azure,Database,Sales,US-West,923,5,1587,166.14,171.18
+05-01-2026,Azure,Compute,Marketing,Europe,616,53,1804,73.92,82.87
+06-08-2026,Azure,Data Transfer,IT,India,775,29,1013,23.25,24.34
+12-09-2026,GCP,Serverless,Sales,US-East,366,14,1657,29.28,30.55
+10-10-2026,AWS,Data Transfer,IT,US-West,551,84,165,16.53,14.71
+26-07-2026,GCP,Storage,Marketing,US-West,770,20,1144,30.8,27.54
+15-01-2026,GCP,Serverless,Marketing,US-West,947,62,1735,75.76,78.44
+11-02-2026,AWS,Database,IT,Europe,42,76,483,7.56,7.14
+28-06-2026,AWS,Serverless,HR,India,979,33,1935,78.32,67.15
+04-03-2026,AWS,Database,Sales,US-West,238,96,1738,42.84,47.25
+19-08-2026,Azure,Database,Marketing,US-West,533,10,1682,95.94,82.64
+29-08-2026,AWS,Serverless,Marketing,US-East,639,20,138,51.12,54.1
+21-02-2026,GCP,Database,Sales,US-East,871,24,1408,156.78,162.85
+06-04-2026,AWS,Database,IT,India,164,84,921,29.52,35.1
+10-08-2026,GCP,Storage,IT,India,432,75,701,17.28,17.62
+19-08-2026,Azure,Data Transfer,IT,Asia-Pacific,914,82,1720,27.42,23.92
+25-08-2026,GCP,Data Transfer,HR,US-East,255,47,884,7.65,7.98
+23-05-2026,GCP,Storage,HR,Asia-Pacific,414,30,1459,16.56,18.95
+20-06-2026,AWS,Serverless,Marketing,Europe,853,94,1311,68.24,81.81
+29-01-2026,AWS,Compute,IT,Asia-Pacific,768,82,770,92.16,92.22
+05-02-2026,GCP,Compute,Sales,US-West,550,75,1366,66,63.5
+13-01-2026,AWS,Compute,Marketing,Asia-Pacific,170,37,1196,20.4,23.81
+09-06-2026,Azure,Storage,Sales,India,756,30,578,30.24,27.73
+23-11-2026,Azure,Storage,Marketing,Europe,711,49,660,28.44,30.3
+06-07-2026,AWS,Database,HR,US-West,126,88,200,22.68,22.5
+31-08-2026,Azure,Compute,Marketing,Asia-Pacific,280,67,613,33.6,29.04
+27-03-2026,AWS,Serverless,HR,Europe,779,71,1879,62.32,60.55
+11-10-2026,GCP,Serverless,Marketing,Europe,701,56,275,56.08,52.87
+07-03-2026,GCP,Compute,IT,US-West,496,72,337,59.52,64.88
+19-06-2026,Azure,Compute,Sales,Asia-Pacific,894,30,1009,107.28,126.81
+14-02-2026,AWS,Compute,IT,Europe,181,79,1182,21.72,20.5
+03-03-2026,AWS,Storage,Marketing,Europe,959,6,1988,38.36,43.5
+14-05-2026,Azure,Storage,Marketing,US-East,283,18,1222,11.32,9.84
+11-10-2026,GCP,Storage,Marketing,Europe,268,34,970,10.72,11.13
+28-01-2026,Azure,Data Transfer,HR,US-East,144,53,594,4.32,3.78
+18-04-2026,GCP,Serverless,Sales,Asia-Pacific,692,16,1046,55.36,65.15
+13-02-2026,AWS,Serverless,Sales,Asia-Pacific,731,94,1637,58.48,65.39
+13-10-2026,GCP,Database,Marketing,Asia-Pacific,757,48,854,136.26,147.2
+27-11-2026,Azure,Storage,Marketing,India,431,37,1420,17.24,19.63
+08-05-2026,AWS,Data Transfer,HR,Asia-Pacific,430,17,310,12.9,13.89
+19-08-2026,Azure,Data Transfer,IT,Europe,195,82,1246,5.85,6.96
+09-07-2026,Azure,Serverless,IT,US-West,938,92,1352,75.04,82.54
+13-08-2026,GCP,Storage,Sales,US-East,373,30,1717,14.92,17.51
+10-10-2026,Azure,Database,HR,India,964,25,1779,173.52,178.9
+01-05-2026,GCP,Storage,Marketing,Asia-Pacific,616,32,1511,24.64,21.95
+26-04-2026,AWS,Compute,Sales,Asia-Pacific,387,52,239,46.44,48.06
+21-08-2026,GCP,Storage,HR,US-West,532,44,640,21.28,19.03
+16-09-2026,AWS,Compute,IT,US-West,589,70,1514,70.68,74.74
+17-07-2026,GCP,Compute,HR,India,900,77,369,108,110.04
+17-05-2026,Azure,Database,IT,US-East,731,91,1882,131.58,140.51
+14-11-2026,GCP,Serverless,HR,Asia-Pacific,205,83,1135,16.4,14
+14-06-2026,GCP,Storage,Sales,India,890,81,1990,35.6,32.69
+13-08-2026,AWS,Compute,IT,Europe,107,27,1512,12.84,13.12
+03-11-2026,Azure,Storage,Sales,Europe,614,85,1460,24.56,29.05
+22-08-2026,GCP,Serverless,Sales,India,993,52,605,79.44,78.19
+21-06-2026,Azure,Serverless,IT,Asia-Pacific,31,6,1229,2.48,2.48
+01-06-2026,GCP,Data Transfer,IT,India,459,88,131,13.77,15.15
+11-11-2026,GCP,Serverless,Marketing,Asia-Pacific,181,24,1197,14.48,15.37
+09-06-2026,Azure,Database,Marketing,US-West,392,63,1294,70.56,67.36
+06-04-2026,GCP,Compute,Marketing,India,143,50,1972,17.16,17.05
+21-08-2026,Azure,Data Transfer,Sales,Asia-Pacific,435,7,1192,13.05,12.09
+29-06-2026,GCP,Database,Sales,India,34,59,912,6.12,7.27
+23-04-2026,AWS,Storage,Marketing,India,512,16,461,20.48,18.34
+14-11-2026,Azure,Compute,Sales,Asia-Pacific,194,44,1772,23.28,22.82
+21-02-2026,GCP,Serverless,Sales,Asia-Pacific,94,70,1556,7.52,6.46
+25-09-2026,GCP,Compute,IT,US-East,576,82,1028,69.12,64.12
+22-10-2026,AWS,Storage,IT,India,772,20,199,30.88,34.68
+23-04-2026,Azure,Data Transfer,Sales,Europe,153,87,1781,4.59,4.22
+11-04-2026,GCP,Data Transfer,Marketing,India,872,38,108,26.16,22.97
+23-04-2026,AWS,Data Transfer,HR,India,919,48,1697,27.57,28.01
+22-03-2026,GCP,Serverless,Marketing,Asia-Pacific,688,10,796,55.04,46.98
+06-07-2026,Azure,Database,HR,India,421,81,1152,75.78,66.66
+23-04-2026,GCP,Database,Marketing,India,233,68,1237,41.94,47.5
+02-01-2026,GCP,Compute,IT,Europe,229,26,561,27.48,30.78
+10-05-2026,GCP,Serverless,Sales,Asia-Pacific,188,22,1020,15.04,17.6
+08-08-2026,GCP,Data Transfer,Sales,India,640,16,1266,19.2,22.06
+23-02-2026,AWS,Data Transfer,IT,US-West,442,56,489,13.26,14.44
+12-08-2026,AWS,Storage,HR,US-East,274,98,731,10.96,9.52
+13-08-2026,Azure,Storage,HR,Europe,963,55,781,38.52,43.3
+06-05-2026,AWS,Data Transfer,HR,India,438,75,256,13.14,15.06
+10-05-2026,AWS,Data Transfer,IT,US-West,671,52,434,20.13,22.74
+22-02-2026,Azure,Serverless,HR,India,425,23,1984,34,34.95
+21-06-2026,AWS,Database,IT,India,462,10,359,83.16,77.46
+06-08-2026,AWS,Storage,Marketing,Asia-Pacific,736,88,181,29.44,33.73
+09-06-2026,Azure,Database,Marketing,Asia-Pacific,206,31,853,37.08,40.96
+17-07-2026,Azure,Serverless,IT,Asia-Pacific,563,57,1564,45.04,53.74
+04-09-2026,Azure,Data Transfer,Sales,US-West,62,52,1295,1.86,1.68
+20-11-2026,GCP,Database,Marketing,India,489,11,1354,88.02,81.77
+22-07-2026,GCP,Data Transfer,HR,US-East,452,63,819,13.56,12.53
+03-07-2026,Azure,Data Transfer,IT,Europe,339,73,174,10.17,11.47
+03-05-2026,Azure,Compute,HR,Asia-Pacific,260,15,1393,31.2,28.56
+12-09-2026,Azure,Database,HR,Asia-Pacific,816,19,725,146.88,128.27
+21-10-2026,GCP,Database,Sales,India,899,68,161,161.82,194.1
+07-10-2026,GCP,Data Transfer,HR,India,792,7,973,23.76,20.4
+21-11-2026,AWS,Serverless,Sales,US-West,976,73,419,78.08,89.19
+08-04-2026,AWS,Compute,Marketing,US-West,934,27,201,112.08,109.6
+17-07-2026,Azure,Data Transfer,IT,Asia-Pacific,132,57,1552,3.96,4.53
+28-08-2026,GCP,Storage,HR,India,888,41,973,35.52,37.09
+24-05-2026,GCP,Storage,IT,US-East,396,13,1845,15.84,18.46
+07-04-2026,GCP,Compute,HR,Europe,348,19,1053,41.76,49.03
+20-07-2026,Azure,Serverless,IT,India,787,7,354,62.96,53.72
+04-05-2026,AWS,Data Transfer,HR,India,357,97,1655,10.71,9.39
+06-07-2026,Azure,Database,HR,US-West,38,74,669,6.84,6.41
+22-11-2026,AWS,Compute,HR,Europe,984,21,211,118.08,128.03
+16-09-2026,AWS,Serverless,HR,Asia-Pacific,44,30,1084,3.52,4.09
+28-05-2026,Azure,Database,HR,India,527,25,1436,94.86,95.9
+09-09-2026,AWS,Storage,HR,Asia-Pacific,405,76,1097,16.2,17.21
+27-05-2026,AWS,Storage,HR,India,632,25,560,25.28,23.16
+28-05-2026,GCP,Database,HR,Asia-Pacific,303,15,807,54.54,61.73
+18-07-2026,AWS,Compute,HR,Europe,598,42,986,71.76,85.29
+04-11-2026,Azure,Storage,IT,US-West,358,76,1585,14.32,13.52
+08-05-2026,Azure,Data Transfer,Sales,Europe,156,92,1988,4.68,4.79
+08-02-2026,AWS,Database,HR,US-East,76,39,1215,13.68,12.04
+09-05-2026,GCP,Database,Sales,US-West,913,18,1175,164.34,171.85
+24-09-2026,GCP,Storage,HR,Europe,529,18,1928,21.16,21.71
+31-05-2026,AWS,Compute,HR,US-East,131,14,619,15.72,14.16
+25-10-2026,AWS,Data Transfer,IT,India,349,16,911,10.47,10.52
+09-04-2026,Azure,Compute,Marketing,India,184,42,1221,22.08,21.35
+20-09-2026,AWS,Serverless,Marketing,Asia-Pacific,909,38,335,72.72,75.09
+09-09-2026,GCP,Serverless,IT,US-West,700,45,1497,56,59.08
+24-05-2026,AWS,Storage,Sales,India,606,14,1704,24.24,20.68
+22-04-2026,Azure,Storage,Marketing,US-West,460,21,1026,18.4,20.54
+01-03-2026,Azure,Storage,IT,India,566,21,656,22.64,24.89
+02-01-2026,Azure,Serverless,IT,Asia-Pacific,145,71,748,11.6,11.35
+31-10-2026,Azure,Compute,Marketing,Europe,864,66,333,103.68,90.05
+11-09-2026,Azure,Compute,Sales,Asia-Pacific,25,99,1155,3,3.34
+20-05-2026,AWS,Storage,IT,US-East,342,5,1412,13.68,16.2
+06-02-2026,AWS,Data Transfer,HR,India,204,16,1761,6.12,5.72
+09-06-2026,AWS,Compute,Sales,US-East,505,8,678,60.6,58.37
+09-01-2026,AWS,Serverless,Sales,US-East,18,46,641,1.44,1.32
+21-08-2026,Azure,Database,Marketing,US-West,837,17,213,150.66,158.48
+09-04-2026,GCP,Database,Marketing,India,343,89,303,61.74,55.82
+27-05-2026,AWS,Database,HR,US-East,342,90,1152,61.56,60
+31-10-2026,GCP,Data Transfer,IT,Europe,336,8,742,10.08,11.03
+27-07-2026,AWS,Storage,Marketing,US-East,24,86,573,0.96,1
+11-05-2026,AWS,Serverless,Marketing,Europe,848,73,796,67.84,66.84
+01-06-2026,GCP,Data Transfer,Sales,US-West,623,23,352,18.69,18.64
+23-02-2026,Azure,Serverless,Marketing,US-East,235,6,1921,18.8,19.68
+30-04-2026,AWS,Serverless,Marketing,Asia-Pacific,434,16,1004,34.72,29.58
+10-06-2026,AWS,Storage,Marketing,US-West,799,85,485,31.96,28.04
+26-04-2026,AWS,Database,Marketing,Europe,417,78,161,75.06,86.95
+16-03-2026,GCP,Storage,Sales,US-West,122,10,614,4.88,4.28
+23-04-2026,Azure,Data Transfer,HR,US-East,437,12,529,13.11,14.39
+14-04-2026,GCP,Data Transfer,HR,India,10,55,679,0.3,0.35
+11-09-2026,GCP,Data Transfer,IT,India,275,15,1660,8.25,7.79
+15-08-2026,Azure,Storage,Marketing,Europe,500,67,1814,20,19.59
+22-04-2026,GCP,Serverless,Sales,Europe,217,61,1264,17.36,18.21
+09-04-2026,Azure,Serverless,IT,India,631,16,842,50.48,58.49
+02-06-2026,AWS,Compute,IT,Europe,721,77,1423,86.52,102.06
+13-07-2026,Azure,Data Transfer,HR,US-West,961,6,774,28.83,31.97
+06-11-2026,AWS,Serverless,Sales,Asia-Pacific,378,12,410,30.24,26.62
+12-06-2026,GCP,Compute,Sales,Asia-Pacific,994,15,570,119.28,129.32
+27-07-2026,GCP,Serverless,Sales,US-West,315,57,1516,25.2,25.04
+18-06-2026,AWS,Data Transfer,HR,Asia-Pacific,21,14,1765,0.63,0.64
+10-06-2026,GCP,Database,HR,US-East,354,89,1568,63.72,55.26
+09-03-2026,Azure,Data Transfer,HR,US-West,474,88,1881,14.22,13.04
+16-10-2026,AWS,Storage,HR,Europe,709,12,908,28.36,31.95
+04-10-2026,GCP,Serverless,HR,US-West,675,40,271,54,54.48
+31-10-2026,AWS,Serverless,Marketing,India,503,97,675,40.24,38.45
+15-05-2026,Azure,Storage,Marketing,Europe,377,80,130,15.08,14.84
+14-07-2026,Azure,Storage,Sales,India,855,18,146,34.2,39.3
+08-05-2026,GCP,Database,IT,Europe,946,58,229,170.28,189.38
+02-02-2026,Azure,Serverless,Sales,Asia-Pacific,429,89,451,34.32,32.44
+25-06-2026,AWS,Serverless,IT,US-West,898,90,1077,71.84,64.02
+22-01-2026,Azure,Database,HR,US-East,800,25,1968,144,135.1
+26-08-2026,AWS,Compute,IT,Europe,180,54,1745,21.6,25.32
+07-06-2026,AWS,Database,Sales,Europe,143,98,1704,25.74,27.12
+07-02-2026,Azure,Data Transfer,Sales,India,974,43,157,29.22,30.29
+18-08-2026,GCP,Serverless,IT,Asia-Pacific,436,24,1229,34.88,36.93
+20-02-2026,Azure,Storage,Marketing,India,34,92,911,1.36,1.33
+21-09-2026,AWS,Data Transfer,HR,India,539,91,1453,16.17,18.31
+10-10-2026,AWS,Serverless,HR,Asia-Pacific,199,11,867,15.92,16.45
+27-01-2026,Azure,Database,Sales,US-East,150,13,1947,27,24.05
+14-08-2026,GCP,Data Transfer,Marketing,India,564,5,782,16.92,15.15
+04-10-2026,GCP,Serverless,IT,India,855,30,1506,68.4,70.99
+13-10-2026,AWS,Compute,HR,Europe,805,42,1285,96.6,113.78
+07-04-2026,AWS,Compute,Marketing,Asia-Pacific,667,42,1096,80.04,76.67
+11-10-2026,GCP,Storage,HR,US-West,324,65,385,12.96,14.96
+13-11-2026,Azure,Serverless,Marketing,US-East,453,48,1194,36.24,40.5
+31-10-2026,AWS,Compute,Marketing,US-East,328,90,1890,39.36,36.87
+27-05-2026,AWS,Database,Sales,Asia-Pacific,450,48,1577,81,69.88
+04-01-2026,GCP,Serverless,HR,Europe,101,78,985,8.08,7.16
+04-02-2026,Azure,Database,IT,Europe,188,66,1690,33.84,37.39
+11-07-2026,GCP,Database,Sales,Asia-Pacific,65,10,1958,11.7,10.76
+18-02-2026,Azure,Compute,Sales,Europe,164,21,496,19.68,19.29
+17-01-2026,Azure,Serverless,IT,US-East,681,55,1638,54.48,55.87
+21-06-2026,Azure,Data Transfer,Sales,US-East,120,42,125,3.6,3.97
+08-08-2026,AWS,Compute,Marketing,US-West,146,28,412,17.52,15.59
+07-06-2026,GCP,Compute,Marketing,Asia-Pacific,241,55,225,28.92,28.7
+15-02-2026,GCP,Serverless,HR,India,477,14,1531,38.16,38.91
+06-01-2026,Azure,Serverless,HR,India,741,76,1688,59.28,61.61
+09-04-2026,AWS,Database,IT,US-West,490,25,1321,88.2,100.23
+21-08-2026,AWS,Serverless,HR,US-West,77,74,910,6.16,5.61
+06-02-2026,GCP,Database,Marketing,Europe,823,89,287,148.14,167.8
+07-10-2026,AWS,Compute,IT,US-West,258,61,797,30.96,33.82
+29-10-2026,AWS,Storage,IT,US-West,332,43,1940,13.28,13.87
+30-06-2026,Azure,Data Transfer,HR,India,931,92,909,27.93,30.58
+05-04-2026,AWS,Compute,Marketing,Europe,913,37,815,109.56,108.93
+09-04-2026,Azure,Serverless,IT,US-West,527,63,1607,42.16,37.88
+07-07-2026,GCP,Data Transfer,Marketing,US-West,985,22,549,29.55,32
+26-04-2026,AWS,Storage,Marketing,Europe,801,60,622,32.04,33.12
+10-07-2026,GCP,Storage,Marketing,Asia-Pacific,441,96,1994,17.64,18.94
+10-09-2026,GCP,Database,HR,Europe,496,61,1477,89.28,86.45
+10-06-2026,AWS,Data Transfer,Sales,India,615,80,1085,18.45,21.54
+13-09-2026,AWS,Database,Sales,Asia-Pacific,438,52,757,78.84,83.22
+19-11-2026,GCP,Compute,IT,US-East,278,46,696,33.36,29.35
+08-05-2026,AWS,Data Transfer,Marketing,Europe,718,31,199,21.54,21.7
+18-01-2026,Azure,Compute,HR,India,546,78,715,65.52,73.04
+08-10-2026,Azure,Database,Marketing,Asia-Pacific,157,56,1047,28.26,31.88
+11-08-2026,AWS,Data Transfer,Marketing,Europe,127,46,1681,3.81,3.9
+23-02-2026,GCP,Database,HR,US-West,859,36,655,154.62,179.85
+27-02-2026,AWS,Data Transfer,Sales,Europe,376,30,377,11.28,10.64
+19-11-2026,AWS,Database,Marketing,US-East,859,29,1816,154.62,153.65
+23-06-2026,GCP,Storage,Marketing,Europe,75,79,1822,3,3.49
+07-10-2026,GCP,Database,Sales,Asia-Pacific,979,27,1749,176.22,205.07
+24-04-2026,Azure,Storage,HR,Asia-Pacific,822,61,590,32.88,35.84
+15-10-2026,GCP,Database,IT,Europe,379,56,354,68.22,78.5
+31-05-2026,Azure,Data Transfer,Sales,Asia-Pacific,184,91,480,5.52,4.86
+07-05-2026,GCP,Data Transfer,IT,US-West,840,97,991,25.2,29.05
+04-06-2026,AWS,Data Transfer,IT,Europe,597,35,641,17.91,17.23
+30-09-2026,Azure,Serverless,Sales,US-West,504,68,1387,40.32,36.79
+14-04-2026,Azure,Compute,Marketing,US-West,982,75,1733,117.84,110.04
+26-10-2026,Azure,Data Transfer,IT,India,123,37,924,3.69,3.68
+03-09-2026,AWS,Storage,IT,Europe,120,89,978,4.8,4.5
+25-06-2026,AWS,Data Transfer,HR,Asia-Pacific,770,6,1452,23.1,22.23
+08-02-2026,AWS,Serverless,Marketing,US-West,448,22,1238,35.84,32.16
+19-06-2026,AWS,Storage,IT,India,724,51,1399,28.96,27.62
+04-09-2026,AWS,Serverless,HR,Europe,156,37,1611,12.48,13.11
+26-01-2026,Azure,Storage,Marketing,Europe,44,88,380,1.76,1.77
+02-11-2026,AWS,Database,Sales,US-East,318,39,1398,57.24,55.6
+13-01-2026,Azure,Compute,Sales,US-East,547,55,872,65.64,72.94
+12-11-2026,AWS,Compute,HR,US-West,759,22,942,91.08,105.9
+09-11-2026,GCP,Serverless,Sales,US-East,23,92,818,1.84,2.05
+05-02-2026,Azure,Compute,IT,US-West,383,76,427,45.96,44.41
+22-06-2026,GCP,Serverless,Marketing,Asia-Pacific,566,34,310,45.28,50.29
+20-01-2026,Azure,Serverless,IT,US-West,437,48,826,34.96,31.58
+17-11-2026,GCP,Serverless,IT,US-East,737,57,1022,58.96,52.81
+21-09-2026,AWS,Compute,Sales,Asia-Pacific,242,14,651,29.04,28.2
+22-05-2026,AWS,Serverless,IT,US-East,714,91,125,57.12,64.7
+23-05-2026,AWS,Compute,Sales,US-West,572,56,126,68.64,64.26
+02-04-2026,Azure,Serverless,Marketing,India,948,53,801,75.84,66.14
+18-11-2026,GCP,Data Transfer,Marketing,Europe,896,15,1206,26.88,24.09
+15-10-2026,AWS,Serverless,IT,US-East,735,70,781,58.8,67.65
+03-08-2026,GCP,Storage,HR,US-West,672,62,512,26.88,28.81
+20-02-2026,GCP,Serverless,Sales,Asia-Pacific,449,94,266,35.92,33.72
+02-06-2026,AWS,Database,Sales,US-East,511,40,1823,91.98,96.06
+05-07-2026,AWS,Serverless,IT,US-East,284,37,268,22.72,23.51
+04-03-2026,GCP,Storage,Sales,Europe,859,51,1924,34.36,37.09
+09-07-2026,AWS,Storage,Sales,US-West,85,17,328,3.4,3.17
+05-05-2026,AWS,Compute,HR,India,448,44,1732,53.76,61.96
+30-05-2026,AWS,Data Transfer,HR,Asia-Pacific,741,93,466,22.23,21.3
+10-11-2026,Azure,Serverless,IT,US-West,869,72,627,69.52,75.98
+27-02-2026,GCP,Compute,HR,Asia-Pacific,965,46,890,115.8,99.08
+01-11-2026,GCP,Data Transfer,IT,US-East,708,23,1770,21.24,20.82
+29-06-2026,Azure,Serverless,Marketing,Europe,298,86,1661,23.84,23.2
+19-06-2026,GCP,Database,IT,Europe,924,98,1987,166.32,173.01
+22-11-2026,AWS,Serverless,Marketing,India,549,23,623,43.92,38.45
+28-09-2026,GCP,Storage,IT,Europe,900,62,1195,36,40.56
+23-02-2026,AWS,Storage,Sales,US-East,701,27,1768,28.04,25.97
+11-04-2026,Azure,Database,HR,India,262,58,205,47.16,51.26
+21-09-2026,AWS,Compute,Marketing,US-West,135,84,831,16.2,18.32
+22-02-2026,GCP,Data Transfer,IT,Europe,186,69,1064,5.58,5.84
+01-03-2026,GCP,Serverless,HR,India,46,16,1812,3.68,4.08
+18-04-2026,GCP,Storage,IT,US-East,419,28,1405,16.76,18.13
+05-01-2026,Azure,Compute,HR,Asia-Pacific,620,38,232,74.4,72.5
+13-04-2026,Azure,Database,HR,Asia-Pacific,619,57,633,111.42,126.25
+15-07-2026,GCP,Storage,IT,US-East,136,12,1074,5.44,5.19
+19-09-2026,AWS,Database,Marketing,US-East,492,22,368,88.56,92.98
+16-02-2026,Azure,Serverless,Marketing,Asia-Pacific,177,61,1535,14.16,15.73
+07-11-2026,GCP,Data Transfer,Sales,India,601,9,772,18.03,17.72
+04-11-2026,GCP,Storage,HR,Asia-Pacific,303,30,1742,12.12,11.59
+24-05-2026,Azure,Storage,Sales,US-East,854,34,890,34.16,34.53
+26-09-2026,Azure,Serverless,Sales,Europe,647,58,1988,51.76,58.81
+04-05-2026,Azure,Compute,IT,US-West,352,17,1870,42.24,49.65
+16-04-2026,AWS,Data Transfer,IT,Europe,319,87,117,9.57,9.96
+07-06-2026,AWS,Storage,IT,Europe,671,33,1877,26.84,29.03
+27-05-2026,GCP,Data Transfer,HR,US-East,537,7,216,16.11,18.79
+25-05-2026,Azure,Storage,IT,Asia-Pacific,549,94,897,21.96,19.42
+30-04-2026,AWS,Data Transfer,IT,India,428,62,1917,12.84,11.96
+15-11-2026,Azure,Database,HR,Europe,453,80,1267,81.54,89.54
+02-10-2026,GCP,Storage,HR,Asia-Pacific,694,6,1840,27.76,31.6
+02-04-2026,AWS,Data Transfer,Marketing,India,567,79,650,17.01,19.56
+27-02-2026,AWS,Compute,IT,Europe,849,32,1028,101.88,101.4
+17-08-2026,AWS,Database,IT,India,245,86,1789,44.1,38.86
+27-04-2026,GCP,Database,IT,Asia-Pacific,448,81,1811,80.64,80.9
+14-11-2026,Azure,Compute,Marketing,US-West,223,90,852,26.76,24.91
+06-10-2026,AWS,Data Transfer,IT,Asia-Pacific,94,80,521,2.82,2.68
+07-05-2026,GCP,Serverless,Marketing,US-East,803,6,1492,64.24,71.97
+09-05-2026,Azure,Compute,Sales,India,753,11,745,90.36,79.19
+27-02-2026,GCP,Data Transfer,Marketing,US-West,94,30,657,2.82,3.21
+02-05-2026,Azure,Compute,Sales,India,930,94,149,111.6,111.56
+01-01-2026,GCP,Compute,IT,India,498,92,777,59.76,63.26
+27-08-2026,Azure,Storage,Sales,Europe,74,80,205,2.96,2.61
+17-10-2026,AWS,Data Transfer,Marketing,US-East,655,20,1339,19.65,19.02
+06-04-2026,Azure,Serverless,HR,India,672,27,757,53.76,47.38
+06-05-2026,GCP,Storage,Sales,Asia-Pacific,636,44,1548,25.44,30.19
+28-04-2026,GCP,Compute,Sales,Asia-Pacific,73,64,1195,8.76,9.92
+17-02-2026,Azure,Compute,IT,Europe,352,77,1087,42.24,42.7
+30-03-2026,AWS,Compute,Marketing,US-East,948,36,941,113.76,105.6
+25-08-2026,AWS,Data Transfer,Sales,US-East,884,19,1908,26.52,31.21
+29-09-2026,Azure,Data Transfer,Sales,Asia-Pacific,928,17,1882,27.84,27.02
+08-07-2026,Azure,Storage,Sales,US-West,361,9,545,14.44,13.09
+11-07-2026,GCP,Serverless,Sales,Europe,167,79,1309,13.36,13.99
+10-03-2026,AWS,Storage,HR,Europe,598,78,169,23.92,28.23
+05-10-2026,Azure,Database,Marketing,Asia-Pacific,500,56,249,90,76.62
+04-09-2026,AWS,Compute,IT,Asia-Pacific,667,81,1369,80.04,74.7
+17-03-2026,Azure,Compute,IT,US-West,864,45,873,103.68,122.18
+03-06-2026,Azure,Compute,HR,US-West,472,57,1661,56.64,51.54
+24-05-2026,AWS,Storage,Marketing,US-East,234,54,1775,9.36,8.33
+27-03-2026,Azure,Storage,Sales,Europe,926,19,1222,37.04,38.88
+04-07-2026,Azure,Compute,HR,Europe,322,11,1401,38.64,44.5
+12-10-2026,GCP,Storage,Marketing,Asia-Pacific,624,44,1686,24.96,25.38
+08-08-2026,Azure,Data Transfer,Sales,US-East,928,32,1786,27.84,33.36
+10-03-2026,Azure,Data Transfer,HR,Europe,868,36,1043,26.04,28.32
+16-02-2026,Azure,Storage,Marketing,US-East,822,19,554,32.88,28.8
+04-04-2026,GCP,Compute,IT,US-East,949,89,1227,113.88,136.37
+26-08-2026,AWS,Storage,IT,Asia-Pacific,475,74,1045,19,18.86
+23-07-2026,GCP,Storage,Marketing,US-East,97,69,700,3.88,3.69
+06-08-2026,GCP,Storage,IT,US-West,892,8,752,35.68,37.29
+08-02-2026,AWS,Database,Marketing,US-West,312,15,824,56.16,53.72
+10-04-2026,GCP,Data Transfer,Sales,India,689,30,332,20.67,18.19
+16-10-2026,AWS,Serverless,Marketing,Asia-Pacific,444,65,1517,35.52,30.21
+11-09-2026,GCP,Serverless,Sales,India,691,41,1624,55.28,55.69
+10-08-2026,AWS,Database,HR,US-West,144,27,1818,25.92,29.62
+23-01-2026,Azure,Storage,Marketing,India,59,97,350,2.36,2.48
+07-09-2026,GCP,Database,HR,Asia-Pacific,441,89,1644,79.38,95.23
+10-01-2026,GCP,Database,IT,Asia-Pacific,349,95,178,62.82,59.7
+03-09-2026,GCP,Compute,Sales,US-East,356,44,1175,42.72,40.51
+21-11-2026,GCP,Data Transfer,Marketing,Europe,655,81,997,19.65,17.8
+10-04-2026,Azure,Serverless,HR,US-East,356,27,1020,28.48,25.84
+17-10-2026,GCP,Storage,Sales,Asia-Pacific,658,20,880,26.32,25
+29-06-2026,Azure,Serverless,Sales,US-West,254,98,325,20.32,22.91
+11-08-2026,Azure,Serverless,IT,US-West,118,65,1174,9.44,11.02
+07-09-2026,Azure,Data Transfer,IT,US-East,834,72,1309,25.02,29.81
+27-05-2026,Azure,Serverless,Sales,Asia-Pacific,808,84,1157,64.64,60.2
+06-04-2026,AWS,Serverless,Sales,US-West,542,35,902,43.36,50.23
+14-09-2026,AWS,Database,Marketing,Asia-Pacific,99,57,841,17.82,17.19
+21-11-2026,GCP,Data Transfer,Sales,US-West,305,29,230,9.15,8.14
+04-01-2026,AWS,Compute,Marketing,Asia-Pacific,121,48,1122,14.52,16.76
+16-01-2026,AWS,Storage,Sales,India,822,16,731,32.88,35.27
+07-10-2026,GCP,Serverless,IT,Asia-Pacific,598,94,1566,47.84,43.42
+04-09-2026,GCP,Storage,Marketing,Asia-Pacific,186,96,937,7.44,7.44
+15-09-2026,GCP,Compute,HR,US-East,352,13,858,42.24,40.15
+09-06-2026,AWS,Storage,IT,India,669,16,1555,26.76,29.65
+01-06-2026,AWS,Compute,Marketing,Europe,110,73,803,13.2,13.31
+27-06-2026,GCP,Database,Marketing,US-East,767,58,596,138.06,165.15
+12-06-2026,Azure,Serverless,HR,Europe,638,58,1526,51.04,44.36
+02-02-2026,GCP,Compute,Marketing,US-West,613,32,422,73.56,71.67
+28-06-2026,Azure,Storage,Sales,Europe,410,60,1333,16.4,16.71
+11-04-2026,Azure,Serverless,HR,Asia-Pacific,37,73,714,2.96,3.04
+25-09-2026,GCP,Database,IT,Europe,946,81,428,170.28,163.57
+19-11-2026,GCP,Serverless,IT,US-East,971,62,1495,77.68,85.85
+06-03-2026,GCP,Compute,Sales,US-East,546,82,1583,65.52,75.75
+17-06-2026,AWS,Database,IT,Europe,67,79,232,12.06,14.21
+26-11-2026,Azure,Storage,Marketing,US-East,507,46,934,20.28,22.95
+12-02-2026,AWS,Database,Marketing,US-East,306,42,750,55.08,63.22
+13-02-2026,AWS,Database,Sales,Europe,143,72,220,25.74,26.84
+12-10-2026,GCP,Data Transfer,IT,India,340,57,705,10.2,11.62
+12-01-2026,AWS,Database,IT,India,258,37,1575,46.44,44.41
+05-04-2026,GCP,Database,Sales,US-West,559,75,1064,100.62,99.56
+29-10-2026,Azure,Serverless,HR,US-East,911,60,228,72.88,70.03
+10-09-2026,GCP,Storage,IT,Europe,950,76,1214,38,38.52
+30-08-2026,AWS,Serverless,HR,US-East,84,55,1727,6.72,6.38
+04-02-2026,AWS,Serverless,IT,Asia-Pacific,663,78,1698,53.04,62.94
+03-08-2026,GCP,Compute,IT,US-East,843,47,128,101.16,97.06
+31-03-2026,GCP,Serverless,IT,US-East,177,19,821,14.16,12.52
+21-09-2026,AWS,Data Transfer,IT,India,780,42,1647,23.4,24.2
+03-04-2026,Azure,Data Transfer,Marketing,Europe,512,19,432,15.36,13.36
+31-03-2026,Azure,Compute,HR,US-East,894,9,1420,107.28,95.34
+25-04-2026,GCP,Storage,HR,India,364,97,1253,14.56,13.49
+15-04-2026,Azure,Storage,IT,US-West,234,87,1416,9.36,9.48
+15-07-2026,AWS,Serverless,IT,India,673,58,1296,53.84,53.93
+10-11-2026,GCP,Serverless,HR,India,540,55,1843,43.2,48.81
+24-04-2026,AWS,Serverless,Marketing,India,155,14,1043,12.4,13.75
+16-03-2026,AWS,Storage,Sales,US-East,969,16,1147,38.76,38.73
+05-08-2026,Azure,Database,Sales,US-East,250,8,1222,45,43.51
+04-10-2026,GCP,Data Transfer,HR,US-West,893,99,1529,26.79,25.74
+06-09-2026,GCP,Database,IT,Asia-Pacific,902,22,455,162.36,181.99
+13-06-2026,Azure,Database,IT,Asia-Pacific,353,84,238,63.54,55.17
+11-07-2026,AWS,Storage,Marketing,Asia-Pacific,758,40,1626,30.32,25.91
+15-08-2026,AWS,Database,Sales,US-West,44,29,1949,7.92,8.94
+26-06-2026,AWS,Compute,Marketing,Asia-Pacific,711,91,1297,85.32,86.77
+09-04-2026,AWS,Serverless,Sales,Asia-Pacific,10,80,128,0.8,0.72
+05-02-2026,GCP,Compute,HR,India,162,40,1030,19.44,18.13
+06-04-2026,GCP,Data Transfer,Sales,US-East,438,71,595,13.14,15.46
+01-06-2026,Azure,Serverless,Marketing,US-East,954,13,1113,76.32,87.83
+31-05-2026,Azure,Database,Marketing,India,517,65,754,93.06,102.22
+09-07-2026,GCP,Data Transfer,Marketing,India,135,57,927,4.05,4.13
+12-08-2026,GCP,Serverless,HR,India,500,22,450,40,41.28
+06-02-2026,AWS,Database,Sales,US-East,491,47,653,88.38,105.29
+25-09-2026,AWS,Compute,Sales,Asia-Pacific,354,39,398,42.48,50.47
+02-07-2026,Azure,Serverless,Marketing,India,921,67,1843,73.68,68.18
+13-01-2026,GCP,Database,Sales,US-West,747,82,1965,134.46,152.46
+06-10-2026,Azure,Compute,IT,India,230,8,1315,27.6,25.37
+05-08-2026,GCP,Data Transfer,IT,Europe,924,97,1795,27.72,25.63
+13-10-2026,AWS,Data Transfer,IT,India,928,45,163,27.84,30.25
+30-09-2026,Azure,Data Transfer,Sales,US-East,732,49,854,21.96,21.78
+03-03-2026,Azure,Data Transfer,HR,India,34,54,869,1.02,1.2
+25-03-2026,GCP,Storage,HR,Europe,537,83,1787,21.48,18.93
+05-08-2026,AWS,Serverless,HR,US-West,191,32,1338,15.28,15.72
+06-07-2026,Azure,Serverless,HR,Asia-Pacific,508,46,933,40.64,47.61
+19-01-2026,AWS,Storage,IT,India,850,84,265,34,39.66
+26-06-2026,Azure,Database,IT,Europe,650,80,1666,117,105.86
+10-04-2026,AWS,Database,Marketing,Europe,51,73,1355,9.18,8.98
+21-08-2026,GCP,Data Transfer,Sales,US-West,924,5,1917,27.72,29.57
+17-03-2026,Azure,Compute,Sales,US-East,490,43,1664,58.8,53.26
+22-09-2026,Azure,Database,HR,India,939,94,1318,169.02,200.93
+11-10-2026,AWS,Compute,IT,Europe,857,21,605,102.84,120.34
+25-07-2026,AWS,Serverless,HR,US-West,757,95,1457,60.56,55.01
+11-08-2026,Azure,Compute,Marketing,Asia-Pacific,881,92,1891,105.72,94.34
+21-02-2026,GCP,Serverless,Sales,Europe,448,39,892,35.84,31.54
+24-05-2026,AWS,Storage,Sales,US-West,411,50,1427,16.44,19.21
+10-03-2026,AWS,Storage,HR,US-East,555,46,932,22.2,20.37
+09-04-2026,AWS,Data Transfer,Marketing,US-East,354,43,1560,10.62,10.57
+25-01-2026,Azure,Database,Sales,Europe,902,94,1446,162.36,163.51
+22-02-2026,Azure,Data Transfer,Marketing,Europe,54,53,1625,1.62,1.72
+31-05-2026,Azure,Serverless,Marketing,India,655,66,957,52.4,45.86
+24-05-2026,Azure,Data Transfer,HR,US-West,30,42,1516,0.9,0.84
+26-02-2026,GCP,Compute,IT,Europe,643,27,905,77.16,90.74
+08-02-2026,GCP,Serverless,HR,India,79,26,1722,6.32,7.38
+19-04-2026,Azure,Storage,IT,India,873,8,1272,34.92,39.23
+30-06-2026,GCP,Database,Marketing,Europe,882,53,860,158.76,136.02
+11-02-2026,AWS,Serverless,IT,US-East,57,63,932,4.56,4.4
+05-07-2026,AWS,Serverless,Marketing,US-West,500,77,1528,40,42.79
+11-08-2026,AWS,Compute,Sales,US-West,560,72,382,67.2,63.59
+02-05-2026,Azure,Database,Sales,US-East,296,75,1485,53.28,62.25
+13-05-2026,AWS,Storage,Sales,Europe,19,91,478,0.76,0.81
+12-06-2026,GCP,Serverless,HR,US-West,551,6,297,44.08,38.58
+03-08-2026,Azure,Serverless,HR,Europe,765,53,1114,61.2,71.49
+09-08-2026,GCP,Compute,Marketing,Europe,283,92,1123,33.96,40.25
+23-08-2026,AWS,Data Transfer,Sales,India,965,99,655,28.95,25.39
+27-11-2026,AWS,Storage,HR,US-East,609,35,455,24.36,25.24
+26-05-2026,AWS,Database,Sales,Europe,765,44,1663,137.7,131.67
+27-08-2026,Azure,Serverless,HR,Asia-Pacific,390,52,1552,31.2,30.81
+17-03-2026,GCP,Serverless,IT,US-East,338,55,1140,27.04,24.68
+09-01-2026,Azure,Storage,IT,US-West,488,47,738,19.52,20.54
+15-03-2026,Azure,Data Transfer,Sales,India,24,59,478,0.72,0.85
+10-09-2026,AWS,Serverless,Marketing,US-West,525,92,779,42,43.1
+18-08-2026,Azure,Storage,HR,US-West,200,53,605,8,7.03
+07-01-2026,Azure,Compute,HR,US-East,177,94,1879,21.24,22.66
+23-06-2026,AWS,Data Transfer,IT,US-West,530,84,998,15.9,15.41
+21-05-2026,Azure,Database,IT,Europe,630,61,175,113.4,130.36
+17-06-2026,AWS,Serverless,Marketing,US-West,146,81,330,11.68,11.7
+19-06-2026,AWS,Storage,Marketing,India,163,19,1839,6.52,5.98
+10-10-2026,AWS,Compute,Marketing,India,397,31,1061,47.64,43.68
+02-05-2026,AWS,Database,Sales,Asia-Pacific,218,72,1371,39.24,43.91
+13-07-2026,Azure,Storage,IT,India,281,84,401,11.24,10.6
+05-01-2026,AWS,Storage,Sales,US-West,152,68,825,6.08,6.8
+29-01-2026,AWS,Database,IT,India,620,98,314,111.6,102.9
+14-06-2026,Azure,Compute,IT,US-East,898,34,1281,107.76,103.73
+16-05-2026,Azure,Compute,HR,India,829,40,168,99.48,100.77
+17-11-2026,GCP,Data Transfer,IT,Europe,78,71,492,2.34,2.76
+25-05-2026,Azure,Serverless,IT,US-East,256,90,1208,20.48,24.09
+23-11-2026,Azure,Database,Sales,Asia-Pacific,270,90,366,48.6,44.83
+05-08-2026,GCP,Database,IT,Europe,797,53,1192,143.46,139.93
+28-10-2026,Azure,Database,Sales,US-West,88,80,710,15.84,14.29
+12-05-2026,Azure,Compute,Marketing,US-West,667,59,1470,80.04,82.32
+19-10-2026,Azure,Serverless,IT,US-West,632,89,1108,50.56,51.13
+11-03-2026,Azure,Data Transfer,IT,Europe,779,60,1061,23.37,27.23
+09-09-2026,GCP,Storage,Sales,Europe,614,72,827,24.56,28.87
+02-10-2026,Azure,Storage,Marketing,Europe,534,99,772,21.36,21.02
+01-07-2026,Azure,Database,HR,US-East,781,48,522,140.58,143.69
+16-06-2026,GCP,Serverless,Marketing,US-East,947,35,1729,75.76,88.16
+01-04-2026,AWS,Compute,Sales,US-West,630,62,1297,75.6,85.61
+21-07-2026,GCP,Serverless,Marketing,India,339,91,1800,27.12,23.09
+19-01-2026,AWS,Serverless,Sales,US-West,198,57,214,15.84,15.24
+08-02-2026,GCP,Compute,Sales,Asia-Pacific,104,88,319,12.48,12.45
+06-05-2026,GCP,Database,HR,US-East,626,83,130,112.68,104.84
+22-06-2026,Azure,Serverless,IT,Europe,17,27,1646,1.36,1.25
+21-05-2026,AWS,Storage,Sales,US-East,76,32,1466,3.04,2.62
+30-08-2026,Azure,Compute,Sales,Europe,505,20,1500,60.6,65.16
+08-08-2026,AWS,Data Transfer,HR,Asia-Pacific,200,41,1253,6,5.65
+06-05-2026,GCP,Database,Sales,Asia-Pacific,375,25,716,67.5,58.61
+27-02-2026,GCP,Compute,IT,US-East,777,83,638,93.24,86.79
+28-05-2026,AWS,Data Transfer,HR,Europe,530,21,838,15.9,17.98
+13-11-2026,Azure,Data Transfer,IT,Asia-Pacific,999,41,1125,29.97,34.41
+01-01-2026,Azure,Serverless,IT,US-West,126,81,970,10.08,10.27
+09-07-2026,Azure,Serverless,HR,US-West,276,23,200,22.08,21.98
+10-07-2026,Azure,Serverless,Sales,Europe,620,34,1656,49.6,59.14
+08-11-2026,GCP,Compute,IT,US-East,494,49,1181,59.28,54.55
+27-04-2026,GCP,Compute,IT,Asia-Pacific,518,22,1512,62.16,57.52
+14-05-2026,GCP,Database,IT,US-East,307,82,791,55.26,52.62
+27-02-2026,GCP,Serverless,IT,US-West,918,66,1040,73.44,66.86
+13-02-2026,GCP,Data Transfer,HR,Asia-Pacific,173,40,440,5.19,5.1
+22-06-2026,Azure,Storage,HR,US-East,385,88,960,15.4,18
+09-06-2026,Azure,Database,Marketing,India,662,56,1143,119.16,126.95
+22-06-2026,Azure,Compute,Marketing,Europe,277,23,1378,33.24,33.05
+13-11-2026,Azure,Database,IT,Europe,558,48,1440,100.44,118.22
+30-10-2026,GCP,Database,Sales,India,83,11,137,14.94,12.95
+29-05-2026,GCP,Database,IT,US-West,517,48,759,93.06,85.95
+21-03-2026,GCP,Database,Sales,Asia-Pacific,82,72,1660,14.76,15.47
+01-08-2026,AWS,Storage,IT,Europe,317,38,1509,12.68,13.51
+22-07-2026,Azure,Serverless,Marketing,India,208,70,1756,16.64,14.37
+09-09-2026,Azure,Data Transfer,Marketing,India,139,73,1027,4.17,4.13
+17-08-2026,GCP,Database,Sales,US-West,767,59,1149,138.06,148.72
+13-06-2026,Azure,Database,IT,US-West,833,14,553,149.94,164.08
+15-08-2026,Azure,Database,Sales,US-East,581,46,1804,104.58,112.25
+27-05-2026,GCP,Serverless,Marketing,Europe,800,45,1446,64,61.58
+20-01-2026,AWS,Compute,IT,US-East,624,81,836,74.88,66.1
+16-02-2026,AWS,Compute,IT,India,817,73,1636,98.04,97.99
+21-08-2026,AWS,Storage,Sales,Asia-Pacific,841,14,918,33.64,30.11
+01-11-2026,GCP,Compute,HR,Asia-Pacific,496,14,872,59.52,70.33
+14-01-2026,Azure,Database,Sales,US-West,862,95,112,155.16,157.69
+23-05-2026,GCP,Database,Marketing,Asia-Pacific,160,64,1014,28.8,27.68
+01-01-2026,GCP,Database,Marketing,Asia-Pacific,678,55,1683,122.04,136.47
+23-02-2026,Azure,Storage,Marketing,Asia-Pacific,215,25,1020,8.6,8.81
+16-09-2026,AWS,Database,Marketing,India,995,12,924,179.1,171.67
+24-05-2026,AWS,Compute,Marketing,Asia-Pacific,188,69,470,22.56,25.59
+12-01-2026,GCP,Serverless,HR,Asia-Pacific,206,96,1414,16.48,19.01
+26-11-2026,AWS,Serverless,IT,Asia-Pacific,744,82,431,59.52,64.61
+12-08-2026,GCP,Data Transfer,Sales,US-East,98,89,1729,2.94,2.55
+29-09-2026,GCP,Compute,Sales,India,808,34,360,96.96,101.63
+05-06-2026,Azure,Database,Marketing,US-West,443,89,1913,79.74,89.08
+08-01-2026,Azure,Serverless,Sales,US-East,797,53,1994,63.76,57.24
+02-05-2026,Azure,Compute,Marketing,Europe,757,13,1328,90.84,84.48
+13-06-2026,GCP,Serverless,HR,India,192,21,796,15.36,17.8
+31-03-2026,Azure,Database,HR,India,218,73,786,39.24,33.63
+16-05-2026,AWS,Serverless,IT,Europe,502,62,1049,40.16,44.72
+05-07-2026,AWS,Data Transfer,HR,Europe,139,61,486,4.17,4.24
+12-11-2026,GCP,Data Transfer,HR,Europe,674,66,920,20.22,20.35
+27-06-2026,GCP,Serverless,IT,US-West,22,99,567,1.76,1.5
+28-01-2026,Azure,Compute,Sales,Asia-Pacific,643,56,1538,77.16,87.71
+08-08-2026,GCP,Compute,Marketing,India,880,65,168,105.6,103.06
+10-02-2026,GCP,Compute,Marketing,Asia-Pacific,741,44,1595,88.92,92.41
+16-08-2026,AWS,Serverless,Sales,Asia-Pacific,115,42,1227,9.2,10
+11-07-2026,AWS,Compute,IT,Europe,384,47,1881,46.08,50.5
+25-05-2026,Azure,Database,Sales,US-West,591,67,1284,106.38,126.02
+20-07-2026,GCP,Data Transfer,HR,US-East,716,23,299,21.48,22.25
+31-07-2026,GCP,Database,IT,US-West,707,54,315,127.26,125.97
+08-08-2026,AWS,Compute,IT,Asia-Pacific,108,37,311,12.96,15.34
+28-08-2026,GCP,Database,IT,US-West,603,17,607,108.54,116.65
+15-02-2026,AWS,Compute,Marketing,Europe,596,82,115,71.52,68.26
+04-02-2026,Azure,Serverless,Sales,US-East,895,66,1621,71.6,64.03
+10-09-2026,AWS,Database,IT,Europe,861,97,983,154.98,177.44
+23-03-2026,GCP,Serverless,IT,US-East,201,47,431,16.08,15.71
+13-09-2026,Azure,Serverless,IT,Asia-Pacific,334,53,816,26.72,28.89
+16-07-2026,AWS,Storage,Sales,US-East,988,40,650,39.52,40.1
+30-10-2026,AWS,Compute,Marketing,US-East,735,14,1724,88.2,81.11
+10-01-2026,Azure,Data Transfer,HR,US-East,836,99,1041,25.08,26.6
+08-11-2026,Azure,Compute,Marketing,US-West,965,10,355,115.8,100.89
+13-10-2026,AWS,Data Transfer,IT,US-West,476,61,1091,14.28,14.2
+30-08-2026,GCP,Compute,Marketing,Asia-Pacific,903,5,1889,108.36,112.84
+08-09-2026,AWS,Serverless,Marketing,US-East,376,75,827,30.08,30.16
+05-01-2026,Azure,Database,HR,India,327,62,979,58.86,65.45
+29-04-2026,AWS,Database,Sales,Asia-Pacific,153,95,914,27.54,31.39
+16-10-2026,Azure,Storage,Sales,US-East,393,25,1295,15.72,17.61
+06-03-2026,Azure,Data Transfer,Marketing,US-East,225,96,748,6.75,5.83
+26-05-2026,GCP,Data Transfer,Marketing,US-West,370,84,1099,11.1,10.19
+12-08-2026,Azure,Data Transfer,Sales,Asia-Pacific,333,60,1621,9.99,10.37
+27-08-2026,Azure,Serverless,Sales,US-East,24,91,570,1.92,2.26
+26-06-2026,GCP,Data Transfer,HR,US-East,226,24,1507,6.78,7.74
+24-09-2026,Azure,Database,IT,Asia-Pacific,501,58,789,90.18,103.25
+09-10-2026,GCP,Serverless,Marketing,India,960,29,1712,76.8,73.43
+04-03-2026,GCP,Compute,Sales,Asia-Pacific,556,32,799,66.72,66.74
+05-08-2026,Azure,Data Transfer,Marketing,Asia-Pacific,192,9,606,5.76,5.84
+11-11-2026,Azure,Data Transfer,Marketing,India,279,25,1091,8.37,7.58
+10-10-2026,AWS,Compute,Sales,Asia-Pacific,954,22,1109,114.48,98.55
+26-06-2026,GCP,Data Transfer,HR,US-East,476,51,1650,14.28,16.87
+08-04-2026,AWS,Compute,Marketing,Asia-Pacific,879,74,903,105.48,98.54
+15-04-2026,Azure,Serverless,HR,India,621,61,930,49.68,46.4
+09-04-2026,AWS,Database,Sales,Europe,528,97,1448,95.04,83.56
+07-11-2026,GCP,Compute,IT,Asia-Pacific,551,23,313,66.12,77.69
+06-01-2026,AWS,Storage,IT,US-West,476,69,1331,19.04,20.05
+16-07-2026,GCP,Compute,Marketing,US-East,314,7,268,37.68,40.82
+13-05-2026,Azure,Data Transfer,Sales,US-East,994,46,1453,29.82,34.86
+16-09-2026,Azure,Serverless,HR,US-West,153,25,1403,12.24,11.88
+23-01-2026,GCP,Serverless,Marketing,US-West,120,44,1077,9.6,10.25
+22-02-2026,Azure,Compute,Sales,Asia-Pacific,241,71,1428,28.92,24.97
+14-06-2026,Azure,Database,Sales,US-West,700,29,245,126,115.34
+21-07-2026,Azure,Storage,HR,Europe,593,59,1898,23.72,27.06
+24-03-2026,Azure,Serverless,Marketing,India,731,88,615,58.48,65.4
+25-05-2026,GCP,Data Transfer,Sales,US-West,741,56,1213,22.23,21.62
+26-03-2026,AWS,Data Transfer,Sales,US-West,601,48,552,18.03,17.7
+19-03-2026,AWS,Database,Sales,Europe,509,89,159,91.62,94.99
+01-01-2026,Azure,Serverless,HR,US-East,604,60,1434,48.32,41.08
+20-02-2026,AWS,Compute,Marketing,US-East,563,59,627,67.56,63.13
+22-06-2026,AWS,Data Transfer,Marketing,Asia-Pacific,282,91,1350,8.46,7.81
+24-07-2026,Azure,Database,Marketing,Europe,712,74,1123,128.16,120.17
+17-09-2026,Azure,Serverless,Marketing,India,182,81,573,14.56,16.48
+15-10-2026,AWS,Serverless,IT,India,982,91,1664,78.56,74.47
+03-02-2026,GCP,Serverless,IT,Europe,16,77,1786,1.28,1.17
+05-04-2026,Azure,Serverless,Marketing,India,164,85,856,13.12,13.47
+13-03-2026,GCP,Serverless,HR,US-East,531,70,881,42.48,48.98
+08-02-2026,AWS,Data Transfer,IT,India,555,23,1202,16.65,15.56
+03-06-2026,Azure,Database,Sales,India,557,87,532,100.26,87.98
+07-09-2026,GCP,Serverless,IT,Europe,930,11,1924,74.4,72.52
+11-06-2026,Azure,Storage,Sales,Europe,527,67,1276,21.08,23.43
+28-04-2026,AWS,Storage,Marketing,India,929,46,1912,37.16,38.75
+16-09-2026,GCP,Database,IT,US-West,923,46,500,166.14,188.71
+02-11-2026,AWS,Compute,HR,Europe,224,63,1402,26.88,31.88
+25-09-2026,AWS,Compute,IT,Asia-Pacific,143,24,156,17.16,19.35
+23-02-2026,Azure,Compute,IT,Asia-Pacific,294,77,1102,35.28,37.44
+24-08-2026,GCP,Storage,IT,US-East,135,21,285,5.4,5.52
+10-08-2026,AWS,Compute,Marketing,India,930,31,497,111.6,96.43
+08-09-2026,AWS,Data Transfer,HR,US-West,448,51,704,13.44,16.05
+09-11-2026,GCP,Serverless,IT,US-East,858,6,887,68.64,67.56
+22-04-2026,AWS,Storage,HR,India,695,67,257,27.8,25.11
+12-09-2026,AWS,Database,Marketing,Europe,161,66,1910,28.98,31.4
+30-10-2026,GCP,Database,Sales,Asia-Pacific,340,23,1816,61.2,58.11
+26-07-2026,GCP,Serverless,IT,US-West,547,21,1482,43.76,46.17
+17-08-2026,GCP,Storage,HR,Asia-Pacific,392,73,1563,15.68,16.55
+07-03-2026,GCP,Compute,HR,Europe,124,43,688,14.88,14.97
+16-03-2026,Azure,Compute,Marketing,India,903,86,565,108.36,123.82
+13-04-2026,GCP,Data Transfer,IT,Europe,491,75,1786,14.73,13.89
+11-07-2026,Azure,Data Transfer,Sales,Europe,293,85,545,8.79,8.85
+09-09-2026,Azure,Compute,HR,Asia-Pacific,908,43,1873,108.96,113.12
+14-08-2026,Azure,Database,IT,US-West,84,40,900,15.12,16.36
+21-10-2026,AWS,Database,Sales,Europe,175,44,1866,31.5,35.42
+02-11-2026,Azure,Data Transfer,HR,Asia-Pacific,198,49,1611,5.94,5.87
+08-04-2026,Azure,Serverless,HR,US-West,87,8,1653,6.96,7.49
+13-10-2026,AWS,Compute,Sales,India,956,29,1196,114.72,103.56
+04-11-2026,AWS,Data Transfer,Sales,India,611,73,1028,18.33,21.56
+06-09-2026,AWS,Data Transfer,Marketing,US-East,697,34,1824,20.91,20.58
+15-06-2026,GCP,Compute,IT,Asia-Pacific,30,80,116,3.6,3.98
+30-01-2026,AWS,Compute,IT,US-West,575,72,1654,69,59.14
+04-09-2026,AWS,Database,Marketing,Europe,193,92,830,34.74,32.02
+16-04-2026,Azure,Serverless,HR,India,880,33,425,70.4,71.84
+20-02-2026,AWS,Serverless,Sales,US-West,231,77,1094,18.48,21.39
+22-03-2026,GCP,Compute,Sales,Asia-Pacific,836,72,1755,100.32,103.78
+13-05-2026,AWS,Storage,Sales,US-East,337,55,712,13.48,15.85
+12-10-2026,GCP,Data Transfer,HR,India,188,28,645,5.64,5.75
+18-05-2026,AWS,Data Transfer,Sales,US-West,797,18,695,23.91,24.43
+03-07-2026,AWS,Compute,Sales,US-West,121,73,1020,14.52,12.95
+26-11-2026,AWS,Storage,Marketing,US-West,745,22,1831,29.8,33.7
+30-09-2026,AWS,Database,HR,Asia-Pacific,735,46,941,132.3,123.89
+10-03-2026,GCP,Compute,IT,Asia-Pacific,68,61,1325,8.16,9.51
+03-02-2026,GCP,Compute,Marketing,Asia-Pacific,336,87,443,40.32,47.13
+19-09-2026,Azure,Data Transfer,Marketing,Europe,914,16,1976,27.42,32.36
+22-02-2026,GCP,Compute,IT,US-West,630,86,1646,75.6,78.03
+24-07-2026,AWS,Compute,Marketing,India,906,21,958,108.72,118.18
+06-05-2026,Azure,Compute,HR,Asia-Pacific,678,34,1523,81.36,91.33
+23-08-2026,Azure,Data Transfer,Sales,Asia-Pacific,200,92,1341,6,5.38
+12-02-2026,Azure,Database,HR,US-West,209,79,544,37.62,39.89
+28-08-2026,AWS,Database,IT,Asia-Pacific,321,27,1888,57.78,49.81
+21-04-2026,GCP,Compute,IT,Europe,717,85,321,86.04,88.12
+06-09-2026,AWS,Data Transfer,Marketing,Europe,44,5,1506,1.32,1.19
+31-05-2026,Azure,Database,HR,Asia-Pacific,388,83,691,69.84,63.84
+02-07-2026,AWS,Database,HR,US-West,396,36,1130,71.28,69.7
+05-04-2026,AWS,Database,IT,US-West,767,13,1395,138.06,138.25
+08-01-2026,GCP,Data Transfer,HR,US-West,246,19,1862,7.38,7.88
+03-07-2026,GCP,Data Transfer,IT,US-East,625,32,1117,18.75,16.43
+08-10-2026,Azure,Compute,HR,Asia-Pacific,528,28,115,63.36,65.03
+14-07-2026,AWS,Serverless,HR,US-West,292,64,1547,23.36,21.35
+14-07-2026,AWS,Database,HR,Europe,10,39,623,1.8,1.89
+04-06-2026,GCP,Serverless,IT,India,740,90,902,59.2,63.53
+03-04-2026,AWS,Data Transfer,Marketing,India,473,31,1876,14.19,14.83
+09-06-2026,AWS,Data Transfer,HR,US-West,239,87,120,7.17,7.95
+02-03-2026,AWS,Data Transfer,IT,India,976,80,1813,29.28,28.33
+02-05-2026,GCP,Serverless,IT,India,181,24,327,14.48,16.19
+20-02-2026,Azure,Data Transfer,HR,US-East,96,69,1107,2.88,2.88
+04-10-2026,Azure,Compute,HR,Europe,562,89,1908,67.44,68.75
+05-01-2026,AWS,Data Transfer,Marketing,Europe,132,53,1411,3.96,4.26
+02-04-2026,Azure,Storage,IT,US-East,852,5,908,34.08,29.19
+19-06-2026,GCP,Serverless,IT,US-East,307,14,1257,24.56,26.5
+13-11-2026,GCP,Storage,Sales,India,894,51,1406,35.76,38.14
+22-01-2026,Azure,Data Transfer,IT,Asia-Pacific,938,63,503,28.14,26.97
+22-11-2026,Azure,Compute,Marketing,India,699,66,1788,83.88,73.82
+01-01-2026,AWS,Database,Sales,US-East,584,90,1189,105.12,92.7
+13-05-2026,Azure,Data Transfer,Sales,Europe,493,22,1772,14.79,17.35
+21-08-2026,AWS,Compute,Sales,India,174,50,1727,20.88,22.79
+12-01-2026,AWS,Serverless,HR,Asia-Pacific,708,36,536,56.64,50.66
+15-02-2026,GCP,Storage,HR,India,392,31,928,15.68,15.29
+03-02-2026,GCP,Storage,IT,US-West,218,96,1033,8.72,9.22
+19-03-2026,GCP,Storage,Sales,India,748,22,358,29.92,34.18
+06-08-2026,GCP,Serverless,Marketing,US-East,441,43,202,35.28,30.53
+28-10-2026,Azure,Compute,HR,Europe,398,53,1092,47.76,44.55
+14-03-2026,GCP,Serverless,Marketing,Europe,569,97,1690,45.52,52.87
+09-10-2026,Azure,Storage,Marketing,US-East,233,86,868,9.32,7.95
+06-09-2026,GCP,Data Transfer,HR,US-West,12,48,1224,0.36,0.33
+16-02-2026,Azure,Database,HR,US-East,381,76,1321,68.58,81.31
+01-05-2026,AWS,Serverless,HR,India,696,58,912,55.68,59.28
+02-08-2026,Azure,Serverless,HR,US-East,455,99,325,36.4,34.27
+27-08-2026,Azure,Compute,Sales,US-East,620,38,1042,74.4,64.98
+25-02-2026,GCP,Compute,Sales,US-West,125,75,562,15,12.9
+17-04-2026,Azure,Serverless,Sales,India,279,40,336,22.32,20.88
+15-11-2026,AWS,Storage,Sales,Asia-Pacific,456,22,1149,18.24,21.13
+17-02-2026,AWS,Database,IT,Asia-Pacific,377,42,1244,67.86,67.56
+02-03-2026,GCP,Compute,Sales,Europe,262,63,605,31.44,34.65
+26-01-2026,AWS,Storage,HR,US-East,326,13,1305,13.04,15.28
+19-10-2026,Azure,Data Transfer,Marketing,Europe,424,77,1834,12.72,12.63
+14-09-2026,AWS,Compute,Sales,US-West,104,76,913,12.48,11.44
+08-01-2026,GCP,Storage,IT,Asia-Pacific,794,55,866,31.76,32.74
+23-04-2026,Azure,Storage,HR,US-East,901,39,733,36.04,42.09
+10-09-2026,GCP,Database,Marketing,US-West,33,86,1666,5.94,6.72
+29-06-2026,Azure,Database,Marketing,US-West,637,9,1438,114.66,100.1
+26-07-2026,AWS,Data Transfer,Sales,US-East,672,18,1090,20.16,22.02
+30-10-2026,GCP,Storage,Marketing,US-West,859,96,1920,34.36,36.08
+07-05-2026,GCP,Storage,Sales,US-East,59,34,717,2.36,2.76
+25-02-2026,Azure,Database,Sales,US-East,511,8,1859,91.98,82.13
+02-08-2026,GCP,Compute,HR,India,727,43,372,87.24,90.46
+14-01-2026,Azure,Compute,HR,Europe,507,88,331,60.84,70.44
+28-01-2026,Azure,Serverless,IT,US-West,344,68,1543,27.52,27.34
+19-03-2026,Azure,Database,HR,US-West,88,29,867,15.84,16.14
+04-08-2026,Azure,Serverless,HR,India,591,32,1565,47.28,41.35
+03-06-2026,AWS,Database,Sales,India,36,80,595,6.48,6.14
+14-01-2026,Azure,Data Transfer,HR,India,280,70,1147,8.4,8.09
+06-07-2026,GCP,Storage,Sales,Asia-Pacific,571,82,1232,22.84,26.97
+08-11-2026,AWS,Data Transfer,Sales,Asia-Pacific,813,26,1826,24.39,23.14
+07-01-2026,GCP,Database,HR,Asia-Pacific,256,35,601,46.08,46.6
+03-01-2026,AWS,Storage,IT,US-East,785,27,1982,31.4,34.07
+21-04-2026,Azure,Compute,IT,US-West,600,52,124,72,65.29
+26-08-2026,AWS,Compute,Marketing,Europe,396,24,1310,47.52,48.48
+27-08-2026,AWS,Serverless,Marketing,US-East,711,42,387,56.88,63.05
+01-10-2026,GCP,Database,HR,US-West,568,59,1751,102.24,117.92
+21-10-2026,GCP,Database,IT,US-West,982,72,437,176.76,188.99
+15-08-2026,Azure,Compute,Sales,India,370,83,1160,44.4,48.14
+15-01-2026,AWS,Data Transfer,Marketing,India,875,92,1917,26.25,23.47
+11-07-2026,AWS,Storage,Sales,US-East,993,93,236,39.72,46.91
+29-04-2026,AWS,Data Transfer,Marketing,India,497,5,607,14.91,13.37
+28-01-2026,Azure,Data Transfer,HR,US-West,361,11,326,10.83,12.14
+21-07-2026,Azure,Compute,IT,India,710,61,419,85.2,80.32
+08-02-2026,Azure,Compute,Marketing,Asia-Pacific,937,99,1963,112.44,132.31
+30-09-2026,Azure,Compute,IT,India,265,16,1015,31.8,35.04
+19-08-2026,Azure,Serverless,Sales,US-West,231,9,1305,18.48,20.58
+27-03-2026,GCP,Data Transfer,HR,US-East,893,54,1997,26.79,24.83
+06-05-2026,AWS,Database,IT,Europe,762,46,185,137.16,137.85
+27-10-2026,AWS,Storage,HR,India,790,16,1590,31.6,33.69
+25-01-2026,AWS,Serverless,IT,US-West,10,22,1025,0.8,0.9
+25-05-2026,AWS,Database,Sales,Europe,555,70,152,99.9,88.55
+13-01-2026,AWS,Data Transfer,Sales,Europe,455,78,959,13.65,16.2
+31-07-2026,AWS,Compute,HR,Asia-Pacific,88,83,966,10.56,12.27
+25-01-2026,AWS,Data Transfer,Sales,Europe,245,98,1358,7.35,6.94
+09-03-2026,AWS,Storage,Marketing,US-West,343,21,1902,13.72,15.61
+08-03-2026,GCP,Serverless,IT,US-West,898,72,1922,71.84,74.1
+21-08-2026,AWS,Serverless,Sales,India,358,75,532,28.64,28.97
+19-04-2026,GCP,Storage,Marketing,India,107,66,1619,4.28,4.11
+26-05-2026,Azure,Database,HR,India,91,45,1098,16.38,17.25
+21-04-2026,AWS,Database,Marketing,Europe,511,99,199,91.98,101.68
+16-08-2026,Azure,Serverless,HR,Europe,976,38,1089,78.08,77.6
+21-04-2026,Azure,Serverless,HR,Asia-Pacific,486,74,698,38.88,41.61
+03-02-2026,Azure,Compute,IT,India,936,49,502,112.32,122.96
+21-04-2026,GCP,Database,IT,US-East,713,62,495,128.34,141.03
+21-09-2026,Azure,Storage,Marketing,Asia-Pacific,774,55,1650,30.96,26.88
+24-08-2026,Azure,Database,IT,US-East,930,38,514,167.4,192.66
+24-03-2026,Azure,Compute,IT,Europe,559,48,1038,67.08,67.78
+11-02-2026,AWS,Serverless,IT,Asia-Pacific,23,19,1736,1.84,1.73
+11-04-2026,AWS,Serverless,Marketing,Asia-Pacific,401,82,776,32.08,29.98
+06-01-2026,GCP,Compute,Sales,US-West,356,74,562,42.72,43.53
+29-06-2026,GCP,Storage,IT,Europe,319,54,640,12.76,14.81
+09-10-2026,AWS,Serverless,IT,Europe,395,36,1749,31.6,31.04
+16-11-2026,GCP,Data Transfer,Marketing,Asia-Pacific,218,71,1742,6.54,7.28
+14-08-2026,AWS,Serverless,Sales,Europe,366,7,1487,29.28,25.88
+11-11-2026,Azure,Data Transfer,IT,Asia-Pacific,983,90,1253,29.49,29.98
+17-08-2026,Azure,Compute,HR,US-West,610,90,183,73.2,87.63
+16-10-2026,GCP,Compute,Marketing,Asia-Pacific,577,78,370,69.24,77.52
+30-05-2026,AWS,Serverless,IT,Europe,103,55,343,8.24,7.61
+04-10-2026,AWS,Database,IT,Europe,102,71,487,18.36,18.83
+17-07-2026,GCP,Data Transfer,HR,Asia-Pacific,349,80,313,10.47,9.76
+11-03-2026,AWS,Storage,HR,Asia-Pacific,606,97,917,24.24,24.08
+22-04-2026,Azure,Serverless,Marketing,Asia-Pacific,454,52,1289,36.32,40.79
+04-01-2026,GCP,Storage,Marketing,India,766,21,1914,30.64,34.31
+27-11-2026,GCP,Serverless,HR,Europe,31,11,158,2.48,2.31
+14-11-2026,AWS,Database,Marketing,Europe,300,17,1725,54,63.33
+05-04-2026,GCP,Database,HR,India,494,70,982,88.92,94.02
+01-06-2026,AWS,Database,IT,Asia-Pacific,793,8,942,142.74,140.31
+07-11-2026,AWS,Database,HR,US-West,315,14,1023,56.7,58.16
+17-05-2026,AWS,Compute,HR,Asia-Pacific,643,92,1627,77.16,81.93
+04-09-2026,AWS,Compute,Sales,Asia-Pacific,137,21,1829,16.44,17.2
+31-08-2026,AWS,Data Transfer,HR,India,634,56,222,19.02,19.4
+31-01-2026,GCP,Storage,HR,Europe,948,10,1771,37.92,38.93
+09-02-2026,Azure,Serverless,Sales,Asia-Pacific,282,87,1536,22.56,20.57
+17-08-2026,Azure,Serverless,Marketing,Europe,857,73,1262,68.56,77.78
+05-02-2026,GCP,Compute,Sales,US-East,451,78,1352,54.12,56.26
+11-08-2026,GCP,Serverless,IT,Europe,512,13,1397,40.96,36.7
+06-01-2026,Azure,Compute,Sales,US-West,139,95,538,16.68,18.65
+18-11-2026,Azure,Data Transfer,IT,US-West,141,81,1121,4.23,4.98
+08-08-2026,Azure,Storage,Marketing,Asia-Pacific,606,87,661,24.24,28.64
+16-03-2026,Azure,Data Transfer,Sales,Europe,944,25,217,28.32,27.73
+04-01-2026,Azure,Database,Sales,Asia-Pacific,491,28,1837,88.38,79.31
+14-05-2026,AWS,Database,Marketing,India,871,8,1004,156.78,161.71
+28-04-2026,GCP,Database,IT,US-West,399,28,1606,71.82,63.88
+04-04-2026,AWS,Data Transfer,Sales,Asia-Pacific,602,63,494,18.06,21.25
+03-03-2026,Azure,Serverless,IT,India,994,7,1826,79.52,72.7
+13-07-2026,Azure,Storage,Sales,Asia-Pacific,334,72,975,13.36,12.54
+22-07-2026,Azure,Database,HR,Europe,78,44,1583,14.04,13.93
+26-01-2026,AWS,Database,Sales,Europe,669,52,1958,120.42,118.51
+22-06-2026,AWS,Database,Marketing,Europe,457,58,1816,82.26,92.8
+27-10-2026,Azure,Storage,Marketing,Europe,537,39,1034,21.48,21.69
+13-05-2026,AWS,Database,IT,US-East,828,99,1201,149.04,135.59
+22-11-2026,AWS,Storage,Sales,India,626,60,1051,25.04,23.63
+28-04-2026,Azure,Database,IT,India,174,93,1535,31.32,32.2
+20-11-2026,AWS,Data Transfer,IT,Europe,497,44,174,14.91,13.44
+02-10-2026,GCP,Data Transfer,HR,US-East,722,81,394,21.66,23.05
+31-07-2026,GCP,Storage,HR,Europe,718,72,1916,28.72,30.1
+13-08-2026,GCP,Data Transfer,Marketing,US-East,435,50,120,13.05,14.36
+20-01-2026,GCP,Storage,IT,Europe,706,82,1294,28.24,33.27
+23-04-2026,Azure,Data Transfer,Marketing,US-West,843,17,1138,25.29,29.57
+20-05-2026,Azure,Data Transfer,Sales,US-West,274,31,1334,8.22,9.71
+16-02-2026,Azure,Storage,IT,Asia-Pacific,884,10,659,35.36,33.08
+01-01-2026,GCP,Serverless,IT,Europe,621,21,1209,49.68,44.52
+31-03-2026,GCP,Data Transfer,Sales,India,351,40,1272,10.53,10.06
+22-05-2026,AWS,Database,Sales,Asia-Pacific,841,85,1823,151.38,176.1
+16-11-2026,AWS,Serverless,Marketing,US-West,735,6,471,58.8,69.98
+07-02-2026,GCP,Storage,Marketing,Europe,287,81,1603,11.48,13.21
+20-10-2026,GCP,Serverless,Sales,Asia-Pacific,683,56,917,54.64,48.55
+19-05-2026,GCP,Compute,Marketing,Europe,448,70,1274,53.76,63.52
+29-11-2026,GCP,Compute,Sales,US-West,166,56,1264,19.92,19.88
+16-09-2026,AWS,Data Transfer,IT,Asia-Pacific,431,96,1192,12.93,11.03
+10-06-2026,GCP,Data Transfer,IT,US-West,260,47,1383,7.8,7.84
+27-06-2026,AWS,Database,HR,US-East,887,94,945,159.66,138.29
+10-01-2026,GCP,Serverless,IT,US-West,618,26,620,49.44,51.44
+18-09-2026,GCP,Compute,Sales,Europe,539,59,1756,64.68,62.64
+18-05-2026,GCP,Data Transfer,Marketing,India,336,71,470,10.08,10.24
+21-06-2026,AWS,Serverless,HR,US-West,970,64,1542,77.6,82.61
+13-01-2026,AWS,Data Transfer,Marketing,India,904,62,200,27.12,31.3
+17-06-2026,Azure,Data Transfer,Sales,US-East,106,16,760,3.18,3.44
+10-05-2026,GCP,Compute,IT,Asia-Pacific,522,92,1781,62.64,62.76
+25-03-2026,Azure,Compute,HR,Asia-Pacific,225,73,1988,27,30.69
+17-11-2026,Azure,Data Transfer,Sales,India,141,88,1067,4.23,4.94
+15-11-2026,AWS,Storage,HR,Asia-Pacific,269,43,342,10.76,9.6
+11-04-2026,AWS,Data Transfer,HR,US-West,134,17,852,4.02,4.17
+25-11-2026,Azure,Data Transfer,IT,India,91,45,611,2.73,2.59
+30-09-2026,GCP,Database,Sales,Europe,292,61,948,52.56,45.54
+22-09-2026,AWS,Database,Marketing,US-West,692,57,654,124.56,135.02
+07-02-2026,GCP,Database,HR,US-West,68,16,1218,12.24,14.1
+04-04-2026,GCP,Storage,HR,US-West,553,17,325,22.12,20.06
+05-04-2026,Azure,Storage,Marketing,Europe,170,78,1641,6.8,7.71
+01-11-2026,Azure,Data Transfer,Sales,US-East,293,61,313,8.79,10.1
+10-03-2026,Azure,Database,HR,Asia-Pacific,115,44,817,20.7,24.22
+14-11-2026,Azure,Storage,HR,India,114,84,166,4.56,4.3
+24-08-2026,AWS,Compute,HR,US-East,448,49,495,53.76,62.7
+30-11-2026,AWS,Data Transfer,Sales,India,237,39,711,7.11,6.84
+17-05-2026,Azure,Serverless,Sales,Asia-Pacific,709,7,1135,56.72,59.18
+17-03-2026,AWS,Data Transfer,Marketing,Europe,591,9,1360,17.73,15.38
+04-02-2026,Azure,Serverless,Sales,US-West,327,94,1957,26.16,22.64
+01-01-2026,GCP,Database,Sales,US-West,473,15,869,85.14,93.84
+23-10-2026,GCP,Serverless,IT,Europe,811,75,1522,64.88,65.24
+16-11-2026,GCP,Database,Marketing,US-East,608,60,506,109.44,102.84
+01-03-2026,Azure,Compute,HR,US-East,891,14,1024,106.92,98.01
+16-11-2026,GCP,Serverless,Sales,India,883,38,1972,70.64,76.61
+24-11-2026,AWS,Data Transfer,HR,Europe,481,71,1603,14.43,12.27
+24-09-2026,GCP,Database,HR,US-East,65,76,746,11.7,13.25
+17-08-2026,GCP,Data Transfer,IT,Europe,634,35,321,19.02,16.69
+27-09-2026,GCP,Storage,Sales,Asia-Pacific,22,79,1279,0.88,0.81
+12-11-2026,AWS,Database,Marketing,US-West,449,75,753,80.82,79.62
+13-10-2026,Azure,Serverless,Sales,US-West,27,70,527,2.16,2.2
+18-10-2026,AWS,Database,HR,US-West,703,74,1281,126.54,123.28
+01-08-2026,Azure,Data Transfer,Marketing,Europe,982,45,1076,29.46,28.35
+14-06-2026,Azure,Compute,Sales,Europe,122,67,1539,14.64,17.38
+05-01-2026,GCP,Database,HR,India,238,36,1105,42.84,46.03
+19-03-2026,Azure,Serverless,HR,US-West,180,24,1449,14.4,12.36
+03-03-2026,AWS,Storage,IT,India,304,61,470,12.16,12.17
+12-05-2026,AWS,Compute,IT,US-West,198,54,1467,23.76,27.47
+30-03-2026,Azure,Storage,IT,India,435,84,1385,17.4,16.63
+25-08-2026,GCP,Database,HR,India,986,29,1406,177.48,156.73
+11-02-2026,GCP,Data Transfer,Sales,Asia-Pacific,88,16,949,2.64,2.94
+30-03-2026,AWS,Data Transfer,IT,India,667,75,955,20.01,21.25
+23-10-2026,GCP,Serverless,Sales,Europe,928,43,328,74.24,77.92
+24-11-2026,Azure,Data Transfer,IT,India,191,21,379,5.73,4.98
+22-10-2026,Azure,Compute,Marketing,US-West,508,49,1993,60.96,54.81
+14-04-2026,AWS,Data Transfer,Marketing,India,807,15,1413,24.21,25.85
+14-01-2026,Azure,Serverless,IT,US-East,771,74,1803,61.68,56.91
+15-10-2026,AWS,Database,HR,US-West,875,27,1170,157.5,161.66
+28-06-2026,Azure,Database,IT,US-East,835,95,1074,150.3,156.42
+05-05-2026,AWS,Data Transfer,IT,US-West,717,74,1838,21.51,20.42
+23-01-2026,GCP,Storage,HR,Europe,844,42,1337,33.76,39.9
+04-03-2026,Azure,Database,Marketing,Europe,80,6,857,14.4,16.49
+23-05-2026,Azure,Data Transfer,Sales,Europe,257,90,1147,7.71,8.5
+02-06-2026,AWS,Serverless,IT,US-East,155,88,420,12.4,10.88
+25-05-2026,AWS,Data Transfer,HR,Asia-Pacific,627,93,373,18.81,16.69
+13-08-2026,Azure,Database,IT,US-West,784,83,655,141.12,144.29
+05-11-2026,AWS,Serverless,HR,Europe,305,97,943,24.4,22.11
+14-04-2026,Azure,Data Transfer,Sales,US-West,591,76,1436,17.73,21.14
+14-04-2026,GCP,Compute,Sales,US-East,479,41,1486,57.48,52.05
+08-02-2026,AWS,Serverless,Marketing,Asia-Pacific,515,53,767,41.2,42.05
+17-07-2026,Azure,Compute,HR,US-East,202,56,1099,24.24,23.69
+14-05-2026,GCP,Storage,HR,US-West,77,37,479,3.08,3.31
+08-03-2026,GCP,Serverless,Marketing,Asia-Pacific,503,26,810,40.24,36.02
+28-06-2026,Azure,Compute,Marketing,Asia-Pacific,826,9,1797,99.12,99.18
+11-02-2026,AWS,Database,HR,US-East,61,22,1593,10.98,10.39
+15-01-2026,Azure,Database,Marketing,Europe,891,42,845,160.38,186.16
+21-04-2026,GCP,Storage,Sales,US-West,372,41,774,14.88,12.86
+06-06-2026,Azure,Serverless,IT,India,806,98,215,64.48,75.43
+16-10-2026,AWS,Serverless,Sales,India,926,99,704,74.08,84.57
+19-08-2026,GCP,Serverless,Marketing,US-East,483,68,1165,38.64,36.87
+06-06-2026,Azure,Storage,HR,US-West,855,14,1919,34.2,38.52
+07-02-2026,AWS,Serverless,HR,US-West,530,83,478,42.4,36.5
+07-04-2026,GCP,Database,Sales,US-East,772,46,1845,138.96,165.14
+16-10-2026,AWS,Compute,HR,US-West,440,52,1329,52.8,54.61
+11-09-2026,GCP,Database,Marketing,Europe,853,48,565,153.54,146.81
+15-07-2026,Azure,Database,Sales,US-East,307,86,1855,55.26,53.98
+27-03-2026,AWS,Compute,HR,Europe,444,91,379,53.28,46.53
+18-11-2026,GCP,Database,IT,US-West,705,20,1771,126.9,151.81
+10-01-2026,AWS,Storage,IT,US-East,700,58,717,28,24.19
+05-01-2026,AWS,Compute,Marketing,US-West,207,39,217,24.84,26.81
+03-05-2026,Azure,Database,HR,US-East,137,32,1360,24.66,24.78
+26-11-2026,AWS,Data Transfer,Marketing,US-West,541,6,408,16.23,19.19
+28-04-2026,GCP,Database,Sales,Europe,993,98,1579,178.74,167.32
+21-10-2026,GCP,Storage,IT,Europe,420,17,1598,16.8,17.41
+08-06-2026,GCP,Serverless,Sales,US-West,943,45,199,75.44,76.86
+30-10-2026,GCP,Database,HR,US-East,849,84,360,152.82,167.49
+16-08-2026,Azure,Serverless,Marketing,India,74,63,1092,5.92,5.17
+04-08-2026,AWS,Data Transfer,Marketing,Europe,703,73,1428,21.09,19.36
+03-07-2026,Azure,Database,Marketing,Europe,250,96,1477,45,41.63
+15-01-2026,AWS,Compute,Sales,India,378,57,385,45.36,50.27
+06-06-2026,AWS,Serverless,IT,US-West,545,49,427,43.6,39.95
+16-05-2026,AWS,Data Transfer,Sales,US-East,393,24,1226,11.79,12.39
+18-09-2026,Azure,Compute,Sales,US-West,440,28,162,52.8,48.86
+06-06-2026,AWS,Compute,HR,Asia-Pacific,976,65,786,117.12,134.87
+16-02-2026,Azure,Compute,HR,Europe,92,95,1405,11.04,13.02
+20-11-2026,GCP,Compute,HR,Asia-Pacific,991,98,1564,118.92,122.66
+28-11-2026,GCP,Database,IT,Europe,840,62,1416,151.2,147.16
+22-06-2026,AWS,Database,IT,Europe,706,31,837,127.08,118.43
+10-05-2026,Azure,Database,HR,Asia-Pacific,960,30,1130,172.8,149.89
+05-04-2026,GCP,Data Transfer,HR,Asia-Pacific,837,11,738,25.11,23.7
+25-04-2026,Azure,Data Transfer,IT,US-West,620,46,1035,18.6,20.07
+31-08-2026,Azure,Data Transfer,Marketing,Asia-Pacific,583,51,1215,17.49,18.13
+19-10-2026,AWS,Storage,IT,US-West,295,57,1313,11.8,13.93
+09-10-2026,GCP,Data Transfer,IT,US-West,998,63,1994,29.94,29.6
+26-10-2026,AWS,Database,IT,US-West,543,42,575,97.74,106.82
+10-10-2026,AWS,Database,HR,Europe,468,73,1634,84.24,86.03
+10-03-2026,GCP,Storage,Marketing,Europe,221,91,1585,8.84,9.1
+28-05-2026,GCP,Storage,IT,Asia-Pacific,135,96,152,5.4,5.1
+11-01-2026,Azure,Data Transfer,HR,Europe,422,57,853,12.66,12.78
+11-09-2026,GCP,Serverless,Sales,Asia-Pacific,508,19,585,40.64,41.24
+26-11-2026,Azure,Storage,Sales,Europe,434,30,1767,17.36,19.05
+07-02-2026,Azure,Compute,IT,US-East,563,52,1613,67.56,79.67
+14-05-2026,Azure,Database,Sales,US-East,619,99,1487,111.42,107.55
+19-07-2026,GCP,Compute,Marketing,Asia-Pacific,970,23,1235,116.4,100.66
+23-01-2026,AWS,Database,Sales,Europe,552,13,508,99.36,101.72
+30-10-2026,Azure,Database,Sales,Europe,167,68,1130,30.06,31.28
+29-10-2026,AWS,Storage,Marketing,US-West,121,97,1865,4.84,4.4
+06-08-2026,AWS,Storage,IT,India,411,58,767,16.44,18.35
+21-05-2026,GCP,Compute,IT,Asia-Pacific,768,55,1320,92.16,110.11
+14-04-2026,AWS,Database,Marketing,India,131,43,934,23.58,27.85
+29-07-2026,AWS,Compute,Marketing,India,282,8,975,33.84,31.1
+21-04-2026,GCP,Serverless,Marketing,Asia-Pacific,303,7,1858,24.24,28.03
+14-04-2026,Azure,Compute,Sales,Europe,407,68,466,48.84,53.56
+12-11-2026,AWS,Data Transfer,Marketing,Asia-Pacific,480,33,1101,14.4,14.53
+20-06-2026,GCP,Compute,HR,India,994,15,349,119.28,123.96
+20-11-2026,AWS,Data Transfer,Sales,Europe,216,62,1718,6.48,7.43
+13-05-2026,AWS,Data Transfer,IT,US-East,119,79,1363,3.57,3.63
+20-10-2026,Azure,Data Transfer,IT,Asia-Pacific,449,31,479,13.47,13.21
+24-11-2026,AWS,Serverless,IT,Asia-Pacific,287,25,971,22.96,23.48
+07-05-2026,GCP,Compute,Sales,Europe,972,43,934,116.64,122.79
+16-04-2026,AWS,Compute,HR,US-East,577,99,1594,69.24,63.44
+02-04-2026,Azure,Serverless,Marketing,US-East,896,50,874,71.68,83.53
+14-10-2026,Azure,Database,Marketing,Europe,924,70,1018,166.32,180.62
+20-02-2026,GCP,Storage,IT,US-West,578,95,1824,23.12,24.78
+29-01-2026,Azure,Compute,IT,Asia-Pacific,949,40,554,113.88,100.76
+23-10-2026,AWS,Storage,Sales,Asia-Pacific,491,79,465,19.64,20.85
+24-10-2026,Azure,Serverless,HR,India,812,86,1413,64.96,57.97
+02-08-2026,GCP,Database,Marketing,Europe,123,69,1997,22.14,19.43
+24-09-2026,Azure,Database,Sales,India,902,67,502,162.36,167.97
+14-09-2026,Azure,Database,Marketing,India,906,39,157,163.08,161.61
+29-10-2026,Azure,Serverless,IT,US-East,829,35,620,66.32,70.04
+11-04-2026,GCP,Data Transfer,Marketing,Asia-Pacific,862,32,1427,25.86,22.79
+20-04-2026,Azure,Data Transfer,HR,India,486,5,1238,14.58,14.59
+01-07-2026,Azure,Storage,HR,US-East,719,29,309,28.76,26.21
+09-11-2026,AWS,Data Transfer,IT,Europe,942,47,1164,28.26,33.78
+01-01-2026,GCP,Data Transfer,HR,India,330,88,915,9.9,10.36
+15-11-2026,Azure,Database,HR,Asia-Pacific,188,71,272,33.84,36.91
+24-02-2026,GCP,Database,Sales,India,906,67,333,163.08,157.19
+29-05-2026,Azure,Storage,Marketing,Europe,228,55,892,9.12,8.05
+05-11-2026,Azure,Compute,IT,India,798,6,1713,95.76,114.1
+17-05-2026,Azure,Storage,IT,Asia-Pacific,958,86,1743,38.32,36.41
+21-07-2026,AWS,Storage,IT,US-East,537,68,892,21.48,21.44
+09-11-2026,AWS,Serverless,IT,Asia-Pacific,501,78,1526,40.08,43.18
+27-04-2026,AWS,Serverless,IT,US-East,900,73,1162,72,61.82
+03-06-2026,GCP,Storage,HR,US-West,70,13,218,2.8,3.17
+18-10-2026,GCP,Storage,Sales,Asia-Pacific,63,6,434,2.52,2.62
+04-03-2026,AWS,Storage,IT,Asia-Pacific,689,38,1459,27.56,26.11
+01-09-2026,GCP,Data Transfer,Sales,Europe,547,64,1662,16.41,14.3
+25-01-2026,Azure,Serverless,Sales,India,857,65,1739,68.56,62.18
+31-03-2026,Azure,Storage,HR,US-East,997,35,1197,39.88,46.39
+16-03-2026,Azure,Database,IT,US-East,74,14,1314,13.32,14.52
+21-10-2026,AWS,Database,HR,Europe,621,80,423,111.78,104.79
+29-07-2026,GCP,Data Transfer,IT,Europe,595,40,1110,17.85,15.58
+17-01-2026,AWS,Data Transfer,HR,India,713,89,1270,21.39,23.35
+08-05-2026,GCP,Compute,Sales,India,180,53,1890,21.6,22.69
+08-09-2026,Azure,Compute,IT,Asia-Pacific,282,74,383,33.84,33.56
+28-06-2026,AWS,Compute,Marketing,US-West,898,53,312,107.76,105.31
+01-07-2026,GCP,Data Transfer,Sales,India,708,7,1758,21.24,19.67
+01-06-2026,GCP,Data Transfer,Marketing,Europe,544,78,1841,16.32,17.7
+25-01-2026,Azure,Data Transfer,Sales,India,400,9,1028,12,14.28
+29-06-2026,AWS,Database,HR,US-East,949,94,851,170.82,155.7
+17-07-2026,AWS,Data Transfer,IT,US-West,702,65,1517,21.06,22.3
+10-06-2026,AWS,Database,Sales,Asia-Pacific,336,89,438,60.48,60.39
+26-06-2026,Azure,Compute,HR,US-East,117,94,1921,14.04,14.13
+12-10-2026,AWS,Compute,IT,US-East,856,30,1145,102.72,96.45
+04-03-2026,Azure,Compute,IT,US-West,171,76,1894,20.52,23.37
+30-05-2026,Azure,Storage,Sales,Asia-Pacific,823,9,1992,32.92,33.57
+03-06-2026,Azure,Storage,IT,Europe,461,19,204,18.44,19.18
+05-06-2026,GCP,Serverless,Sales,Asia-Pacific,215,20,1589,17.2,16.45
+18-02-2026,AWS,Serverless,IT,India,599,5,1582,47.92,43.78
+25-03-2026,AWS,Serverless,Marketing,US-East,25,20,1555,2,1.76
+26-06-2026,Azure,Storage,HR,India,336,41,869,13.44,14.78
+28-05-2026,Azure,Storage,Marketing,Europe,617,7,815,24.68,22.67
+28-04-2026,AWS,Serverless,Sales,India,668,56,1945,53.44,58.33
+04-03-2026,Azure,Serverless,Marketing,Asia-Pacific,11,51,1897,0.88,0.87
+08-07-2026,AWS,Data Transfer,Sales,India,19,99,1742,0.57,0.57
+18-02-2026,GCP,Serverless,IT,Europe,443,17,862,35.44,35.94
+23-11-2026,Azure,Data Transfer,IT,Europe,134,84,1344,4.02,3.93
+14-09-2026,AWS,Database,Sales,Europe,90,59,478,16.2,14.34
+12-08-2026,Azure,Storage,Marketing,Asia-Pacific,494,25,1345,19.76,18.94
+21-05-2026,AWS,Serverless,IT,Europe,661,70,1381,52.88,57.23
+03-08-2026,AWS,Storage,HR,US-East,847,58,812,33.88,36.69
+30-07-2026,Azure,Storage,IT,Europe,159,31,1490,6.36,6.04
+14-11-2026,GCP,Storage,HR,India,809,42,1893,32.36,32.72
+01-02-2026,AWS,Database,Marketing,India,882,94,1472,158.76,145.7
+07-06-2026,AWS,Compute,HR,India,349,62,324,41.88,38.68
+12-10-2026,AWS,Serverless,HR,Asia-Pacific,138,66,1837,11.04,9.47
+01-11-2026,GCP,Compute,HR,India,447,50,837,53.64,62.43
+13-10-2026,GCP,Compute,HR,Asia-Pacific,760,93,335,91.2,84.25
+24-05-2026,Azure,Compute,IT,Asia-Pacific,510,15,282,61.2,56.89
+19-01-2026,GCP,Storage,HR,Europe,67,76,811,2.68,2.54
+18-01-2026,Azure,Data Transfer,IT,US-East,207,12,1992,6.21,5.56
+14-09-2026,Azure,Storage,HR,Europe,220,75,1881,8.8,9.45
+19-03-2026,GCP,Storage,Sales,Europe,923,68,543,36.92,32.35
+24-06-2026,Azure,Compute,Marketing,Asia-Pacific,911,25,1988,109.32,98.06
+13-07-2026,GCP,Storage,HR,Asia-Pacific,54,76,722,2.16,2.32
+23-04-2026,Azure,Compute,Sales,India,106,67,1129,12.72,12.32
+24-04-2026,GCP,Data Transfer,HR,India,288,89,1359,8.64,9.48
+10-08-2026,GCP,Serverless,HR,Europe,544,68,1250,43.52,45.48
+15-06-2026,Azure,Compute,HR,US-West,419,24,1227,50.28,47.24
+15-11-2026,AWS,Data Transfer,Sales,US-West,470,12,848,14.1,15.2
+12-05-2026,Azure,Serverless,Marketing,India,400,62,1603,32,28.5
+21-09-2026,GCP,Database,Sales,US-West,856,50,254,154.08,159.9
+24-02-2026,AWS,Compute,Marketing,India,53,35,356,6.36,6.38
+11-05-2026,Azure,Compute,HR,Asia-Pacific,36,97,334,4.32,4.08
+15-10-2026,Azure,Database,IT,Europe,803,13,599,144.54,153.42
+23-09-2026,Azure,Database,HR,US-East,106,19,388,19.08,22.04
+11-06-2026,AWS,Compute,Marketing,Europe,984,98,609,118.08,141.65
+28-03-2026,GCP,Database,Sales,India,557,30,1675,100.26,106.55
+24-02-2026,Azure,Storage,HR,India,630,14,1923,25.2,24.99
+15-10-2026,Azure,Serverless,Sales,Europe,576,33,808,46.08,42.8
+27-06-2026,Azure,Serverless,Sales,India,713,84,884,57.04,53.62
+08-01-2026,Azure,Serverless,Sales,US-West,228,40,993,18.24,18.56
+17-11-2026,Azure,Storage,HR,US-West,194,88,875,7.76,7.59
+09-11-2026,GCP,Database,Sales,India,78,41,1692,14.04,16.42
+04-09-2026,GCP,Data Transfer,Sales,India,838,90,397,25.14,24.61
+19-11-2026,Azure,Database,HR,US-West,139,75,1733,25.02,24.54
+12-09-2026,AWS,Compute,Sales,India,576,27,236,69.12,68.03
+24-11-2026,GCP,Serverless,HR,India,899,45,475,71.92,82.19
+23-02-2026,AWS,Database,Marketing,Europe,618,97,186,111.24,119.89
+06-09-2026,GCP,Data Transfer,Marketing,US-East,857,84,1542,25.71,27.38
+27-08-2026,Azure,Compute,Marketing,US-West,608,32,1877,72.96,70.55
+17-08-2026,GCP,Storage,Sales,Europe,815,52,1322,32.6,37.04
+08-03-2026,Azure,Storage,IT,US-East,640,42,1586,25.6,22.1
+20-02-2026,GCP,Data Transfer,IT,India,729,35,536,21.87,25.26
+07-04-2026,Azure,Compute,Sales,India,343,18,1433,41.16,42.37
+02-04-2026,Azure,Serverless,IT,Europe,934,77,1719,74.72,73.93
+21-09-2026,Azure,Database,HR,India,163,95,1877,29.34,30.04
+18-10-2026,Azure,Compute,IT,Asia-Pacific,556,92,1404,66.72,72.3
+06-04-2026,AWS,Storage,Sales,Europe,88,81,1446,3.52,3.01
+29-03-2026,Azure,Data Transfer,Sales,US-East,588,94,863,17.64,20.37
+19-03-2026,AWS,Data Transfer,HR,Europe,864,33,801,25.92,26.08
+15-10-2026,AWS,Database,Marketing,US-West,422,55,1041,75.96,73.68
+30-04-2026,Azure,Data Transfer,Sales,Europe,555,53,251,16.65,14.96
+29-10-2026,AWS,Data Transfer,HR,India,618,47,1425,18.54,18.61
+14-06-2026,GCP,Compute,IT,India,178,96,1401,21.36,21.87
+01-07-2026,Azure,Serverless,IT,Asia-Pacific,690,96,1774,55.2,54.72
+11-08-2026,AWS,Database,HR,Asia-Pacific,672,76,1811,120.96,131.55
+07-11-2026,Azure,Compute,HR,Asia-Pacific,592,91,1131,71.04,70.85
+07-01-2026,Azure,Serverless,Sales,US-East,524,97,906,41.92,49.74
+26-11-2026,Azure,Compute,IT,Asia-Pacific,323,9,334,38.76,41.08
+20-09-2026,AWS,Compute,HR,US-East,41,46,774,4.92,5.57
+10-06-2026,GCP,Data Transfer,IT,Asia-Pacific,296,11,660,8.88,7.89
+31-05-2026,GCP,Serverless,HR,US-East,603,46,1425,48.24,47.71
+26-03-2026,AWS,Database,IT,Europe,52,40,137,9.36,9.06
+27-05-2026,Azure,Database,Marketing,Europe,912,31,1259,164.16,172.26
+22-04-2026,AWS,Serverless,Sales,India,626,62,921,50.08,57.66
+05-02-2026,AWS,Data Transfer,IT,US-East,10,50,520,0.3,0.26
+12-10-2026,AWS,Storage,Marketing,US-West,582,70,1342,23.28,20.38
+07-07-2026,Azure,Compute,IT,India,279,29,447,33.48,38.42
+23-03-2026,AWS,Data Transfer,IT,Europe,189,77,1931,5.67,5.24
+02-01-2026,Azure,Serverless,Marketing,US-East,745,31,1669,59.6,64.61
+30-10-2026,AWS,Compute,IT,Asia-Pacific,527,5,1987,63.24,65.77
+16-07-2026,GCP,Database,IT,US-West,112,91,1202,20.16,23.01
+11-01-2026,AWS,Storage,Sales,Europe,19,78,847,0.76,0.68
+22-08-2026,AWS,Database,Marketing,India,592,46,372,106.56,95.42
+14-07-2026,GCP,Serverless,Marketing,US-East,99,56,1284,7.92,8.28
+29-04-2026,Azure,Compute,HR,US-West,235,29,1810,28.2,33.31
+20-01-2026,Azure,Serverless,IT,US-East,679,58,407,54.32,54.06
+18-09-2026,AWS,Compute,Sales,Asia-Pacific,749,71,1497,89.88,86.68
+20-10-2026,GCP,Data Transfer,IT,India,926,10,1075,27.78,29.51
+13-09-2026,Azure,Storage,IT,US-East,135,62,832,5.4,6.35
+10-08-2026,AWS,Data Transfer,HR,Europe,965,74,1132,28.95,33.09
+14-08-2026,GCP,Data Transfer,IT,India,218,57,1924,6.54,7.84
+22-02-2026,Azure,Serverless,Sales,Europe,106,70,543,8.48,7.27
+07-10-2026,Azure,Storage,Sales,US-East,83,62,1236,3.32,2.95
+22-03-2026,GCP,Compute,HR,India,636,86,1328,76.32,81.15
+21-07-2026,GCP,Compute,IT,Europe,200,91,504,24,27.29
+07-06-2026,GCP,Database,Sales,Asia-Pacific,691,6,1821,124.38,118.14
+30-04-2026,GCP,Compute,IT,Asia-Pacific,828,80,952,99.36,92.77
+28-02-2026,AWS,Serverless,IT,US-East,969,26,1320,77.52,87.24
